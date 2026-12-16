@@ -241,6 +241,10 @@ export const ar: ArticleTranslation = {
           a: "نعم، تقنيًا: في أكتوبر 2026 لا توجد تونس في قائمة الجنسيات المستثناة ولا في قائمة المواقع المحجوبة لدى RedotPay، لذلك يمكن للمواطن التونسي التسجيل، دون ضمان القبول. أما قانونيًا، فلا يوجد قانون ولا منشور من البنك المركزي يرخّص للمقيم في تعبئة بطاقة عملات رقمية، لذلك فالمقيمون في تونس الذين يستعملون RedotPay معرّضون لأحكام مجلة الصرف التونسية (القانون 76-18).",
         },
         {
+          q: "كيف أفتح حساب RedotPay وأحصل على البطاقة وأنا في تونس؟",
+          a: "حمّل تطبيق RedotPay وأنشئ حسابًا وتحقق من هويتك ثم اشحن الرصيد. بعد ذلك اضغط على Card واختر البطاقة الافتراضية (10 USD) وأدخل عنوان الفوترة بالإنجليزية ثم اضغط على Pay. لا يمكن إلغاء الدفع ولا استرجاعه. في ديسمبر 2026 تضع RedotPay تونس ضمن الأماكن التي لا يمكنها توصيل البطاقة الفعلية إليها، لذلك اعتمد على البطاقة الافتراضية إذا كنت في تونس. ويبقى الخطر القانوني على المقيمين في تونس قائمًا.",
+        },
+        {
           q: "هل يوجد رمز ترويجي لـ RedotPay؟",
           a: "نعم: الرمز الترويجي j2eb5 يمنحك مكافأة ترحيبية بقيمة 5 USD في حساب RedotPay جديد، كما تعرضه صفحة التسجيل في RedotPay في أكتوبر 2026. أدخل الرمز عند التسجيل لأنه لا يمكن إضافته بعد ذلك. يجب استعمال المكافأة خلال 30 يومًا ولا يمكن دفع معلوم البطاقة بها، والرسوم والسقوف والباقات هي نفسها كما في التسجيل العادي.",
         },
@@ -275,6 +279,9 @@ export const ar: ArticleTranslation = {
         { label: "RedotPay: شروط التحقق من الهوية", url: "https://helpcenter.redotpay.com/en/articles/10920717-identity-verification-requirements" },
         { label: "RedotPay: البلدان والمناطق غير المدعومة", url: "https://helpcenter.redotpay.com/en/articles/10339263-redotpay-unsupported-countries-regions" },
         { label: "RedotPay: قيود الدخول حسب الموقع", url: "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions" },
+        { label: "RedotPay: الحصول على بطاقة افتراضية", url: "https://helpcenter.redotpay.com/en/articles/10721182-how-to-apply-for-a-virtual-card" },
+        { label: "RedotPay: الحصول على بطاقة فعلية", url: "https://helpcenter.redotpay.com/en/articles/10721338-how-to-apply-for-a-redotpay-physical-card" },
+        { label: "RedotPay: قيود توصيل البطاقات", url: "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions" },
         { label: "RedotPay: شروط الاستعمال", url: "https://www.redotpay.com/terms" },
         { label: "RedotPay: P2P Marketplace", url: "https://www.redotpay.com/p2p-marketplace" },
         { label: "RedotPay: سحب العملات الرقمية إلى محفظة أخرى", url: "https://helpcenter.redotpay.com/en/articles/10339292-how-do-i-withdraw-crypto-from-redotpay-to-another-wallet-or-platform" },

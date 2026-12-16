@@ -241,6 +241,10 @@ export const en: ArticleTranslation = {
           a: "Yes, technically: as of October 2026, Tunisia is not on RedotPay's unsupported-nationality or blocked-location lists, so Tunisian citizens can apply, although approval is not guaranteed. Legally, no Tunisian law or BCT circular authorises residents to fund a crypto card, so residents of Tunisia who use RedotPay are exposed under the Tunisian exchange code (law 76-18).",
         },
         {
+          q: "How do I open a RedotPay account and get the card from Tunisia?",
+          a: "Download the RedotPay app, create an account, verify your identity and add funds. Then tap Card, choose the virtual card (10 USD), enter your billing address in English and tap Pay. The payment cannot be cancelled or refunded. In December 2026, RedotPay lists Tunisia among the places where it cannot deliver physical cards, so the virtual card is the one to plan for from Tunisia. The legal risk for residents of Tunisia still applies.",
+        },
+        {
           q: "Is there a RedotPay promo code?",
           a: "Yes: the promo code j2eb5 gives a 5 USD welcome reward on a new RedotPay account, as RedotPay's sign-up page shows in October 2026. Enter the code when you register, because it cannot be added later. The reward must be used within 30 days and cannot pay the card fee, and fees, limits and plans are the same as a normal sign-up.",
         },
@@ -275,6 +279,9 @@ export const en: ArticleTranslation = {
         { label: "RedotPay: identity verification requirements", url: "https://helpcenter.redotpay.com/en/articles/10920717-identity-verification-requirements" },
         { label: "RedotPay: unsupported countries and regions", url: "https://helpcenter.redotpay.com/en/articles/10339263-redotpay-unsupported-countries-regions" },
         { label: "RedotPay: location-based access restrictions", url: "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions" },
+        { label: "RedotPay: how to get a virtual card", url: "https://helpcenter.redotpay.com/en/articles/10721182-how-to-apply-for-a-virtual-card" },
+        { label: "RedotPay: how to get a physical card", url: "https://helpcenter.redotpay.com/en/articles/10721338-how-to-apply-for-a-redotpay-physical-card" },
+        { label: "RedotPay: card delivery restrictions", url: "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions" },
         { label: "RedotPay: Terms of Service", url: "https://www.redotpay.com/terms" },
         { label: "RedotPay: P2P Marketplace", url: "https://www.redotpay.com/p2p-marketplace" },
         { label: "RedotPay: withdrawing crypto to another wallet", url: "https://helpcenter.redotpay.com/en/articles/10339292-how-do-i-withdraw-crypto-from-redotpay-to-another-wallet-or-platform" },
