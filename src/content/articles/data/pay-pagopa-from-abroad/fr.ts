@@ -257,6 +257,10 @@ export const fr: ArticleTranslation = {
           a: "1,50 EUR pour un avis jusqu’à 248,50 EUR et 2,50 EUR au-delà, en octobre 2026. PayPal ajoute environ 4 % s’il convertit la devise pour un compte tunisien. La commission pagoPA est fixée par le prestataire de paiement et peut changer : vérifiez le total commission comprise avant d’appuyer sur Paga.",
         },
         {
+          q: "Qu’est-ce que Mooney sur la page de paiement pagoPA, et combien coûte-t-il avec PayPal ?",
+          a: "Mooney est l’un des prestataires de paiement qui peuvent traiter votre paiement PayPal sur checkout.pagopa.it. Vous ne payez pas sur le site de Mooney : vous choisissez PayPal, puis Mooney s’il est proposé. En décembre 2026, pagoPA indique pour Mooney avec PayPal une commission de 1,50 EUR jusqu’à 248,50 EUR et de 2,50 EUR au-delà. Comparez le total avec les autres prestataires affichés avant d’appuyer sur Paga.",
+        },
+        {
           q: "Combien de temps avant que l’université voie mon paiement pagoPA ?",
           a: "Souvent quelques jours. Votre université valide le paiement sur son propre portail : vérifiez Infostud ou Delphi après avoir payé et gardez le reçu pagoPA. Si le paiement n’apparaît toujours pas après environ une semaine, envoyez le reçu au secrétariat étudiant : Tor Vergata prévient qu’un paiement de la taxe régionale non validé signifie que vous n’êtes pas inscrit.",
         },
@@ -281,6 +285,7 @@ export const fr: ArticleTranslation = {
         { label: "pagoPA : montant débité mais paiement échoué", url: "https://assistenza.pagopa.gov.it/hc/it/articles/46234924012561" },
         { label: "pagoPA : pourquoi les prestataires prennent une commission", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958813866769" },
         { label: "pagoPA : transparence des coûts", url: "https://www.pagopa.gov.it/it/cittadini/trasparenza-costi/" },
+        { label: "pagoPA : commissions de Mooney", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "PayPal Italie : payer pagoPA avec PayPal", url: "https://www.paypal.com/it/digital-wallet/pagopa" },
         { label: "PayPal Tunisie : conditions d’utilisation", url: "https://www.paypal.com/tn/legalhub/paypal/useragreement-full?locale.x=en_TN" },
         { label: "PayPal Tunisie : frais pour les particuliers", url: "https://www.paypal.com/tn/digital-wallet/paypal-consumer-fees?locale.x=en_TN" },
