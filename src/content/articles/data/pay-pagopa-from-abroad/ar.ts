@@ -259,6 +259,10 @@ export const ar: ArticleTranslation = {
           a: "1.50 يورو لإشعار حتى 248.50 يورو، و2.50 يورو فوق ذلك، حسب أرقام أكتوبر 2026. ويضيف PayPal حوالي 4% إذا حوّل العملة لحساب تونسي. عمولة pagoPA يحدّدها مزوّد الدفع وقد تتغير، لذلك تأكد من المجموع مع العمولة قبل أن تضغط على Paga.",
         },
         {
+          q: "ما هو Mooney في صفحة دفع pagoPA، وكم يأخذ عند الدفع عبر PayPal؟",
+          a: "Mooney هو أحد مزوّدي الدفع الذين قد يظهرون لك عندما تختار PayPal في checkout.pagopa.it. عمولته عبر PayPal هي 1.50 يورو حتى 248.50 يورو، و2.50 يورو فوق ذلك، و1.50 يورو عبر Apple Pay، حسب صفحة العمولات الرسمية لـ pagoPA (بيانات 16 ديسمبر 2026). وإذا ظهر لك مزوّدون آخرون، قارن المجموع مع العمولة واختر الأرخص.",
+        },
+        {
           q: "متى ترى الجامعة أنني دفعت عبر pagoPA؟",
           a: "غالبًا بعد بضعة أيام. تصادق جامعتك على الدفع في بوابتها الخاصة، فراجع Infostud أو Delphi بعد الدفع واحتفظ بوصل pagoPA. وإذا لم يظهر الدفع بعد أسبوع تقريبًا، أرسل الوصل إلى مكتب شؤون الطلبة: تنبّه Tor Vergata إلى أن عدم المصادقة على دفع الضريبة الجهوية يعني أنك غير مسجّل.",
         },
@@ -277,6 +281,7 @@ export const ar: ArticleTranslation = {
         { label: "pagoPA: الدفع عبر pagoPA", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958790454417-Pagare-con-pagoPA" },
         { label: "pagoPA: دفع إشعار من الخارج لغير الإيطاليين", url: "https://assistenza.pagopa.gov.it/hc/it/articles/37287486009617" },
         { label: "pagoPA: طرق الدفع المقبولة", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39527536398609" },
+        { label: "pagoPA: عمولات Mooney", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "pagoPA: الدفع عبر PayPal", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39530555323409-Pagare-con-PayPal" },
         { label: "pagoPA: الدفع ببطاقات الائتمان أو البطاقات البنكية", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39529857745041" },
         { label: "pagoPA: لا أستطيع الدفع ببطاقة أجنبية", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958814436113" },

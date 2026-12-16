@@ -257,6 +257,10 @@ export const fr: ArticleTranslation = {
           a: "1,50 EUR pour un avis jusqu’à 248,50 EUR et 2,50 EUR au-delà, en octobre 2026. PayPal ajoute environ 4 % s’il convertit la devise pour un compte tunisien. La commission pagoPA est fixée par le prestataire de paiement et peut changer : vérifiez le total commission comprise avant d’appuyer sur Paga.",
         },
         {
+          q: "Qu’est-ce que Mooney sur le checkout pagoPA, et combien prend-il avec PayPal ?",
+          a: "Mooney est l’un des prestataires de paiement que vous pouvez voir en choisissant PayPal sur checkout.pagopa.it. Avec PayPal, il prend 1,50 EUR jusqu’à 248,50 EUR et 2,50 EUR au-delà, et 1,50 EUR avec Apple Pay, selon la page officielle des commissions de pagoPA (données du 16 décembre 2026). Si d’autres prestataires sont proposés, comparez le total commission comprise et prenez le moins cher.",
+        },
+        {
           q: "Combien de temps avant que l’université voie mon paiement pagoPA ?",
           a: "Souvent quelques jours. Votre université valide le paiement sur son propre portail : vérifiez Infostud ou Delphi après avoir payé et gardez le reçu pagoPA. Si le paiement n’apparaît toujours pas après environ une semaine, envoyez le reçu au secrétariat étudiant : Tor Vergata prévient qu’un paiement de la taxe régionale non validé signifie que vous n’êtes pas inscrit.",
         },
@@ -275,6 +279,7 @@ export const fr: ArticleTranslation = {
         { label: "pagoPA : payer avec pagoPA", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958790454417-Pagare-con-pagoPA" },
         { label: "pagoPA : payer un avis de l’étranger si vous n’êtes pas italien", url: "https://assistenza.pagopa.gov.it/hc/it/articles/37287486009617" },
         { label: "pagoPA : moyens de paiement acceptés", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39527536398609" },
+        { label: "pagoPA : commissions appliquées par Mooney", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "pagoPA : payer avec PayPal", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39530555323409-Pagare-con-PayPal" },
         { label: "pagoPA : payer par carte de crédit ou de débit", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39529857745041" },
         { label: "pagoPA : impossible de payer avec une carte étrangère", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958814436113" },

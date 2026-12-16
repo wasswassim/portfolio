@@ -258,6 +258,10 @@ export const en: ArticleTranslation = {
           a: "EUR 1.50 for a notice up to EUR 248.50 and EUR 2.50 above, as of October 2026. PayPal adds about 4% if it converts the currency for a Tunisian account. The pagoPA fee is set by the payment provider and can change, so check the total with the fee included before you press Paga.",
         },
         {
+          q: "What is Mooney on the pagoPA checkout, and what does it charge with PayPal?",
+          a: "Mooney is one of the payment providers you may see when you choose PayPal on checkout.pagopa.it. With PayPal it charges EUR 1.50 up to EUR 248.50 and EUR 2.50 above, and EUR 1.50 with Apple Pay, according to pagoPA's official fee page (data of 16 December 2026). If other providers are offered, compare the total with the fee included and pick the cheapest.",
+        },
+        {
           q: "How long until the university sees my pagoPA payment?",
           a: "Often a few days. Your university validates the payment on its own portal, so check Infostud or Delphi after paying and keep the pagoPA receipt. If the payment still does not appear after about a week, send the receipt to the student office: Tor Vergata warns that an unvalidated regional tax payment means you are not enrolled.",
         },
@@ -276,6 +280,7 @@ export const en: ArticleTranslation = {
         { label: "pagoPA: paying with pagoPA", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958790454417-Pagare-con-pagoPA" },
         { label: "pagoPA: paying a notice from abroad if you are not Italian", url: "https://assistenza.pagopa.gov.it/hc/it/articles/37287486009617" },
         { label: "pagoPA: accepted payment methods", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39527536398609" },
+        { label: "pagoPA: fees charged by Mooney", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "pagoPA: paying with PayPal", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39530555323409-Pagare-con-PayPal" },
         { label: "pagoPA: paying with credit or debit cards", url: "https://assistenza.pagopa.gov.it/hc/it/articles/39529857745041" },
         { label: "pagoPA: I can't pay with a foreign card", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958814436113" },
