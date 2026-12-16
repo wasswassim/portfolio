@@ -46,13 +46,14 @@ export const fr: ArticleTranslation = {
     {
       type: "fees",
       title: "Frais de la carte RedotPay (octobre 2026)",
-      text: "Aucuns frais de tenue mensuels ou annuels. Recharger avec une carte bancaire coûte 3 % (minimum 1 USD).",
+      text: "Aucuns frais de tenue mensuels ou annuels. Recharger avec une carte bancaire coûte 3 % (minimum 1 USD). RedotPay ne peut pas livrer la carte physique en Tunisie.",
       feeIds: ["redotpay-virtual", "redotpay-physical", "redotpay-fx", "redotpay-conversion"],
     },
     {
       type: "ul",
       items: [
         "**Plafonds** : jusqu'à 100 000 USD par opération. Retraits 3 par jour et 30 par mois, jusqu'à 3 750 USD par jour sur une carte en USD (moins dans certains pays) (tableau des frais et plafonds).",
+        "**Carte physique** : RedotPay classe la Tunisie parmi les lieux où il ne peut pas livrer de carte physique ([restrictions de livraison](https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions), vérifié en décembre 2026). Les 100 USD ne sont pas remboursables une fois payés : ne commandez donc pas la carte physique à une adresse tunisienne.",
         "**KYC** : photo de votre pièce d'identité originale, scan du visage, adresse et 4 ou 5 questions sur votre métier et l'origine des fonds (vérification d'identité).",
         "**Qui garde l'argent** : les soldes sont détenus par Red Dot Trust Ltd, une société fiduciaire de Hong Kong. Les conditions précisent que le compte n'est pas un compte bancaire.",
         "**Binance Pay** : Binance a mis fin à Binance Pay sur RedotPay le 3 avril 2026 ([Cointelegraph](https://cointelegraph.com/news/binance-redotpay-lawsuit-alleged-473-million-losses)). Une recharge depuis Binance passe donc désormais par un retrait crypto classique vers une adresse de dépôt RedotPay (voir la partie sur la recharge en P2P ci-dessous).",
@@ -128,7 +129,7 @@ export const fr: ArticleTranslation = {
       rows: [
         ["Qui peut l'ouvrir", "Les citoyens tunisiens ne sont pas exclus. Validation non garantie", "Résidents tunisiens ayant au moins le bac"],
         ["Réseau", "Visa", "Non indiqué sur les pages des émetteurs"],
-        ["Frais de carte", "10 USD virtuelle, 100 USD physique, pas de frais mensuels", "Selon l'émetteur (Banque Zitouna : 20 TND par an)"],
+        ["Frais de carte", "10 USD virtuelle, 100 USD physique (non livrée en Tunisie), pas de frais mensuels", "Selon l'émetteur (Banque Zitouna : 20 TND par an)"],
         ["Coût de change / conversion", "1,2 % de change + 1 % de conversion", "Taux et frais de votre banque"],
         ["Plafonds", "100 000 USD par opération", "1 000 TND par année civile"],
         ["Alimentation", "Dépôt crypto, carte bancaire (3 %), P2P", "Dinars dans une banque tunisienne ou à La Poste"],
@@ -246,7 +247,7 @@ export const fr: ArticleTranslation = {
         },
         {
           q: "Combien coûte la carte RedotPay ?",
-          a: "La carte virtuelle RedotPay coûte 10 USD et la carte physique 100 USD, sans frais mensuels ni annuels. Un paiement dans une autre devise ajoute 1,2 %, et la conversion des cryptos pour payer ajoute 1 %. RedotPay publie les frais et plafonds à jour dans le tableau des frais et plafonds de son centre d'aide. Ils changent avec le temps, vérifiez-les avant de commander une carte.",
+          a: "La carte virtuelle RedotPay coûte 10 USD et la carte physique 100 USD, sans frais mensuels ni annuels. RedotPay ne peut pas livrer la carte physique en Tunisie. Un paiement dans une autre devise ajoute 1,2 %, et la conversion des cryptos pour payer ajoute 1 %. RedotPay publie les frais et plafonds à jour dans le tableau des frais et plafonds de son centre d'aide. Ils changent avec le temps, vérifiez-les avant de commander une carte.",
         },
         {
           q: "Comment recharger RedotPay avec des USDT achetés sur Binance ?",
@@ -298,7 +299,7 @@ export const fr: ArticleTranslation = {
     {
       type: "keyFacts",
       items: [
-        { label: "Carte RedotPay", value: "Visa. 10 USD virtuelle, 100 USD physique, sans frais mensuels" },
+        { label: "Carte RedotPay", value: "Visa. 10 USD virtuelle, 100 USD physique (non livrée en Tunisie), sans frais mensuels" },
         { label: "Coût d'un paiement en euros", value: "1,2 % de change + 1 % de conversion crypto" },
         { label: "Recharge", value: "Dépôt crypto, carte bancaire (3 %) ou P2P (RedotPay ou Binance)" },
         { label: "Résidents de Tunisie", value: "Aucun texte n'autorise les cryptos. Exposition juridique" },
