@@ -46,13 +46,14 @@ export const en: ArticleTranslation = {
     {
       type: "fees",
       title: "RedotPay card fees (as of October 2026)",
-      text: "There is no monthly or annual maintenance fee. Funding with a bank card costs 3% (minimum 1 USD).",
+      text: "There is no monthly or annual maintenance fee. Funding with a bank card costs 3% (minimum 1 USD). RedotPay cannot ship the physical card to Tunisia.",
       feeIds: ["redotpay-virtual", "redotpay-physical", "redotpay-fx", "redotpay-conversion"],
     },
     {
       type: "ul",
       items: [
         "**Limits**: up to 100,000 USD per transaction. ATM withdrawals 3 a day and 30 a month, up to 3,750 USD a day on a USD card (lower in some countries) (fee and limit table).",
+        "**Physical card**: RedotPay lists Tunisia among the places where it cannot ship physical cards ([card delivery restrictions](https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions), checked in December 2026). The 100 USD fee cannot be refunded once paid, so do not order the physical card to a Tunisian address.",
         "**KYC**: a photo of your original ID, a face scan, your home address and 4-5 questions on your job and source of funds (identity verification).",
         "**Who holds the money**: balances are held by Red Dot Trust Ltd, a Hong Kong trust company. The Terms say the account is not a bank account.",
         "**Binance Pay**: Binance ended Binance Pay support on RedotPay on 3 April 2026 ([Cointelegraph](https://cointelegraph.com/news/binance-redotpay-lawsuit-alleged-473-million-losses)), so a Binance top-up now goes through a normal crypto withdrawal to a RedotPay deposit address (see the P2P top-up section below).",
@@ -128,7 +129,7 @@ export const en: ArticleTranslation = {
       rows: [
         ["Who can open it", "Tunisian citizens are not excluded. Approval not guaranteed", "Tunisian residents with at least the baccalaureate"],
         ["Card network", "Visa", "Not stated on issuer pages"],
-        ["Card fee", "10 USD virtual, 100 USD physical, no monthly fee", "Varies by issuer (Banque Zitouna: 20 TND a year)"],
+        ["Card fee", "10 USD virtual, 100 USD physical (not shipped to Tunisia), no monthly fee", "Varies by issuer (Banque Zitouna: 20 TND a year)"],
         ["FX / conversion cost", "1.2% FX + 1% conversion", "Your bank's rate and fees"],
         ["Limits", "100,000 USD per transaction", "1,000 TND per calendar year"],
         ["How it is funded", "Crypto deposit, bank card (3%), P2P", "Dinars at a Tunisian bank or La Poste"],
@@ -250,7 +251,7 @@ export const en: ArticleTranslation = {
         },
         {
           q: "How much does the RedotPay card cost?",
-          a: "The RedotPay virtual card costs 10 USD and the physical card 100 USD, with no monthly or annual fee. Payments in another currency add 1.2%, and converting crypto to spend it adds 1%. RedotPay publishes the current fees and limits in the fee and limit table of its help centre, and they change over time, so check it before you order a card.",
+          a: "The RedotPay virtual card costs 10 USD and the physical card 100 USD, with no monthly or annual fee. RedotPay cannot ship the physical card to Tunisia. Payments in another currency add 1.2%, and converting crypto to spend it adds 1%. RedotPay publishes the current fees and limits in the fee and limit table of its help centre, and they change over time, so check it before you order a card.",
         },
         {
           q: "How do I top up RedotPay with USDT from Binance?",
@@ -305,7 +306,7 @@ export const en: ArticleTranslation = {
     {
       type: "keyFacts",
       items: [
-        { label: "RedotPay card", value: "Visa. 10 USD virtual, 100 USD physical, no monthly fee" },
+        { label: "RedotPay card", value: "Visa. 10 USD virtual, 100 USD physical (not shipped to Tunisia), no monthly fee" },
         { label: "Cost on a euro payment", value: "1.2% FX + 1% crypto conversion" },
         { label: "Top-up", value: "Crypto deposit, bank card (3%) or P2P (RedotPay or Binance)" },
         { label: "Residents of Tunisia", value: "No text authorises crypto. Legally exposed" },
