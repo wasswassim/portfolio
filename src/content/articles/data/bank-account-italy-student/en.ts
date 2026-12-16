@@ -252,6 +252,10 @@ export const en: ArticleTranslation = {
           a: "Try another branch first, ideally one near a campus: in my experience, the first branch often did not know the procedure for non-EU students. If banks keep refusing, ask for a conto di base, the basic account Italian law gives anyone legally staying in the EU, and ask for the reason for any refusal in writing, as the Bank of Italy expects banks to explain refusals.",
         },
         {
+          q: "Can I open an Italian bank account online?",
+          a: "Yes, once you live in Italy, but your identity document decides where. Revolut opens in its app with an Italian address and gives an Italian IBAN. Intesa Sanpaolo lets new customers living in Italy open XME Conto online with an Italian codice fiscale, but it asks them to upload an Italian identity document, and its app bank isybank asks for one too. With only a Tunisian passport, plan to open the Intesa account at a branch, as I did.",
+        },
+        {
           q: "Can I open a bank account in Italy before I arrive?",
           a: "In practice, no, not with Intesa Sanpaolo or Revolut: Intesa Sanpaolo needs an Italian codice fiscale from a foreign citizen living in Italy, and Revolut does not accept residents of Tunisia. Wise registration may work from Tunisia, but the Wise card is not available there, so plan to open your main account in your first weeks in Rome.",
         },
@@ -268,6 +272,7 @@ export const en: ArticleTranslation = {
         { label: "Intesa Sanpaolo: conto di base", url: "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/conti-e-libretti/conto-di-base.html" },
         { label: "Intesa Sanpaolo: conto di base fee sheet", url: "https://www.intesasanpaolo.com/content/dam/vetrina/trasparenza/it/Documenti/Doc/Pdf/FI/FI-Other/FI-1221.pdf" },
         { label: "isybank (Intesa Sanpaolo group)", url: "https://www.isybank.com/" },
+        { label: "isybank: FAQ on opening an account", url: "https://www.isybank.com/it/domande-frequenti.html" },
         { label: "Bank of Italy: supervisory guidance on the conto di base (5 August 2026)", url: "https://www.bancaditalia.it/media/notizia/orientamenti-di-vigilanza-di-tutela-sull-offerta-del-conto-di-base/" },
         { label: "Revolut: getting an Italian IBAN", url: "https://help.revolut.com/it-IT/help/migration-to-italian-iban/question-getting-an-italian-iban/" },
         { label: "Revolut: supported countries", url: "https://help.revolut.com/en-US/help/profile-and-plan/profile-plan/verifying-identity/what-countries-are-supported/" },

@@ -253,6 +253,10 @@ export const ar: ArticleTranslation = {
           a: "جرّب أولًا فرعًا آخر، ويُفضّل قرب جامعة: حسب تجربتي، الفرع الأول كثيرًا ما لم يكن يعرف الإجراء الخاص بالطلبة غير الأوروبيين. إذا تواصل الرفض، اطلب conto di base، وهو الحساب الأساسي الذي يضمنه القانون الإيطالي لكل من يقيم بصفة قانونية في الاتحاد الأوروبي، واطلب سبب أي رفض كتابيًا، لأن Banca d'Italia تنتظر من البنوك أن تشرح أسباب رفضها.",
         },
         {
+          q: "هل يمكن فتح حساب بنكي إيطالي عبر الإنترنت؟",
+          a: "نعم، بعد أن تستقر في إيطاليا، لكن الأمر يتوقف على وثيقة هويتك. يُفتح حساب Revolut من التطبيق بعنوان إيطالي ويعطي رقم IBAN إيطاليًا. ويسمح Intesa Sanpaolo للحرفاء الجدد المقيمين في إيطاليا بفتح XME Conto عبر الإنترنت مع codice fiscale إيطالي، لكنه يطلب منهم تحميل وثيقة هوية إيطالية، وكذلك يفعل بنكه الرقمي isybank. إذا كان لديك جواز سفر تونسي فقط، فخطّط لفتح حساب Intesa في الفرع كما فعلت أنا.",
+        },
+        {
           q: "هل يمكن فتح حساب في إيطاليا قبل الوصول؟",
           a: "عمليًا لا، لا في Intesa Sanpaolo ولا في Revolut: يشترط Intesa Sanpaolo codice fiscale إيطاليًا للأجنبي المقيم في إيطاليا، وRevolut لا يقبل المقيمين في تونس. قد ينجح التسجيل في Wise وأنت مقيم في تونس، لكن بطاقة Wise غير متوفرة هناك، لذلك خطّط لفتح حسابك الرئيسي في أسابيعك الأولى في روما.",
         },
@@ -269,6 +273,7 @@ export const ar: ArticleTranslation = {
         { label: "Intesa Sanpaolo: conto di base", url: "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/conti-e-libretti/conto-di-base.html" },
         { label: "Intesa Sanpaolo: ورقة معاليم conto di base", url: "https://www.intesasanpaolo.com/content/dam/vetrina/trasparenza/it/Documenti/Doc/Pdf/FI/FI-Other/FI-1221.pdf" },
         { label: "isybank (مجموعة Intesa Sanpaolo)", url: "https://www.isybank.com/" },
+        { label: "isybank: أسئلة شائعة حول فتح الحساب", url: "https://www.isybank.com/it/domande-frequenti.html" },
         { label: "Banca d'Italia: توجيهات حول conto di base (5 أوت 2026)", url: "https://www.bancaditalia.it/media/notizia/orientamenti-di-vigilanza-di-tutela-sull-offerta-del-conto-di-base/" },
         { label: "Revolut: الحصول على IBAN إيطالي", url: "https://help.revolut.com/it-IT/help/migration-to-italian-iban/question-getting-an-italian-iban/" },
         { label: "Revolut: الدول المقبولة", url: "https://help.revolut.com/en-US/help/profile-and-plan/profile-plan/verifying-identity/what-countries-are-supported/" },
