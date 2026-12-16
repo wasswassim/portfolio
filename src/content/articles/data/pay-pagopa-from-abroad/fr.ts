@@ -27,7 +27,7 @@ export const fr: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "Payer pagoPA est une démarche normale et courante. D’après mon expérience, beaucoup d’étudiants tunisiens font payer leurs avis par une agence d’études en Tunisie. Si vous payez vous-même, il y a trois façons simples : par carte en ligne, avec PayPal en ligne, ou en espèces dans un bureau de tabac (tabaccheria) ou un bureau de poste une fois en Italie.",
+      text: "Payer pagoPA est une démarche normale et courante. D’après mon expérience, beaucoup d’étudiants tunisiens font payer leurs avis par une [agence d’études en Tunisie](article:wsc-tunisia). Si vous payez vous-même, il y a trois façons simples : par carte en ligne, avec PayPal en ligne, ou en espèces dans un bureau de tabac (tabaccheria) ou un bureau de poste une fois en Italie.",
     },
     {
       type: "p",
