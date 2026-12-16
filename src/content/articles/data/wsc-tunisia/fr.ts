@@ -5,9 +5,9 @@ export const fr: ArticleTranslation = {
   slug: "wsc-tunisie-etudier-en-italie",
   title: "Étudier en Italie avec WSC Tunisie",
   subtitle: "Mon expérience avec l’agence : les 5 étapes, les 5 500 TND payés en trois fois, et comment tout faire gratuitement soi-même",
-  seoTitle: "WSC Tunisie avis : prix et étapes pour étudier en Italie",
+  seoTitle: "WSC Tunisie avis 2026 : prix (5 500 TND), étapes, adresse",
   metaDescription:
-    "Mon avis sur WSC Tunisie : les 5 étapes pour étudier en Italie, les 5 500 TND payés en trois fois, vos documents et comment tout faire gratuitement.",
+    "Mon avis sur WSC Tunisie (bureaux à Tunis et à Sousse) : les 5 étapes pour étudier en Italie, les 5 500 TND en trois fois et la voie gratuite.",
   imageAlt: "Le Colisée de Rome avec un immense drapeau italien suspendu sur sa façade et la foule devant",
   keywords: ["WSC Tunisie", "World Study Center Tunis", "agence pour étudier en Italie pour les Tunisiens", "agence études Italie Tunisie", "WSC Tunisie avis", "WSC Tunisie prix"],
   summary:

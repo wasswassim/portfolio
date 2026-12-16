@@ -28,7 +28,7 @@ export const en: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "Paying pagoPA is a normal, everyday process. In my experience, many Tunisian students have a study agency in Tunisia pay their notices for them. If you pay yourself, there are three simple ways: by card online, with PayPal online, or in cash at a tabaccheria (tobacconist) or post office once you are in Italy.",
+      text: "Paying pagoPA is a normal, everyday process. In my experience, many Tunisian students have a [study agency in Tunisia](article:wsc-tunisia) pay their notices for them. If you pay yourself, there are three simple ways: by card online, with PayPal online, or in cash at a tabaccheria (tobacconist) or post office once you are in Italy.",
     },
     {
       type: "p",
