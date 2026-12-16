@@ -8,7 +8,7 @@ export const fr: ArticleTranslation = {
   subtitle: "Frais de la carte, recharge en P2P, transferts sûrs et cadre juridique",
   seoTitle: "RedotPay Tunisie 2026 : code promo, frais et recharge P2P",
   metaDescription:
-    "RedotPay en Tunisie expliqué : frais et plafonds de la carte Visa, recharge P2P via RedotPay ou Binance, envoi sûr d'USDT et ce que dit le code des changes.",
+    "RedotPay fonctionne-t-il en Tunisie ? Inscription et KYC, carte virtuelle ou physique, frais, recharge P2P via Binance et ce que dit le code des changes.",
   imageAlt: "Le Colisée de Rome avec un immense drapeau italien suspendu sur son flanc et la foule devant",
   keywords: ["RedotPay Tunisie", "code promo RedotPay", "carte RedotPay", "frais carte RedotPay", "recharger RedotPay en P2P", "RedotPay légal en Tunisie", "recharger RedotPay avec Binance P2P", "envoyer des USDT vers RedotPay"],
   summary:
@@ -241,6 +241,10 @@ export const fr: ArticleTranslation = {
           a: "Oui, techniquement : en octobre 2026, la Tunisie ne figure ni sur la liste des nationalités exclues ni sur celle des lieux bloqués par RedotPay, donc un citoyen tunisien peut s'inscrire, sans garantie de validation. Juridiquement, aucune loi ni circulaire de la BCT n'autorise un résident à alimenter une carte crypto : les résidents de Tunisie qui utilisent RedotPay sont exposés au regard du code des changes tunisien (loi 76-18).",
         },
         {
+          q: "Comment s'inscrire à RedotPay depuis la Tunisie, et quelle carte peut-on obtenir ?",
+          a: "Inscrivez-vous dans l'application RedotPay, puis passez la vérification d'identité : pièce d'identité originale encore valable au moins 3 mois, scan du visage, adresse et court questionnaire. Demandez ensuite la carte virtuelle (10 USD, non remboursables). Le centre d'aide de RedotPay indique que les cartes physiques ne peuvent pas être livrées en Tunisie (vérifié en décembre 2026). Pouvoir s'inscrire ne change pas la loi : les résidents qui alimentent la carte sont exposés au regard du code des changes tunisien.",
+        },
+        {
           q: "Existe-t-il un code promo RedotPay ?",
           a: "Oui : le code promo j2eb5 donne une récompense de bienvenue de 5 USD sur un nouveau compte RedotPay, comme l'affiche la page d'inscription de RedotPay en octobre 2026. Saisissez le code à l'inscription, car il ne peut pas être ajouté après. La récompense doit être utilisée sous 30 jours et ne paie pas les frais de carte. Les frais, plafonds et formules sont les mêmes qu'une inscription normale.",
         },
@@ -275,6 +279,8 @@ export const fr: ArticleTranslation = {
         { label: "RedotPay : exigences de vérification d'identité", url: "https://helpcenter.redotpay.com/en/articles/10920717-identity-verification-requirements" },
         { label: "RedotPay : pays et régions non pris en charge", url: "https://helpcenter.redotpay.com/en/articles/10339263-redotpay-unsupported-countries-regions" },
         { label: "RedotPay : restrictions d'accès selon la localisation", url: "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions" },
+        { label: "RedotPay : restrictions de livraison de la carte", url: "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions" },
+        { label: "RedotPay : obtenir une carte virtuelle", url: "https://helpcenter.redotpay.com/en/articles/10721182-how-do-i-get-a-virtual-card" },
         { label: "RedotPay : conditions d'utilisation", url: "https://www.redotpay.com/terms" },
         { label: "RedotPay : P2P Marketplace", url: "https://www.redotpay.com/p2p-marketplace" },
         { label: "RedotPay : retirer des cryptos vers un autre portefeuille", url: "https://helpcenter.redotpay.com/en/articles/10339292-how-do-i-withdraw-crypto-from-redotpay-to-another-wallet-or-platform" },

@@ -8,7 +8,7 @@ export const en: ArticleTranslation = {
   subtitle: "Card Fees, P2P Top-Up, Safe Wallet Transfers and the Legal Position",
   seoTitle: "RedotPay Tunisia 2026: Promo Code, Fees and P2P Top-Up",
   metaDescription:
-    "RedotPay in Tunisia explained: Visa card fees and limits, P2P top-up via RedotPay or Binance, sending USDT safely and what the Tunisian exchange code says.",
+    "Does RedotPay work in Tunisia? Sign-up and ID check, virtual or physical card, fees, P2P top-up via Binance and what the Tunisian exchange code says.",
   imageAlt: "The Colosseum in Rome with a giant Italian flag hanging from its side and crowds in front",
   keywords: ["RedotPay Tunisia", "RedotPay promo code", "RedotPay card", "RedotPay card fees", "top up RedotPay with P2P", "is RedotPay legal in Tunisia", "top up RedotPay from Binance P2P", "send USDT to RedotPay safely"],
   summary:
@@ -241,6 +241,10 @@ export const en: ArticleTranslation = {
           a: "Yes, technically: as of October 2026, Tunisia is not on RedotPay's unsupported-nationality or blocked-location lists, so Tunisian citizens can apply, although approval is not guaranteed. Legally, no Tunisian law or BCT circular authorises residents to fund a crypto card, so residents of Tunisia who use RedotPay are exposed under the Tunisian exchange code (law 76-18).",
         },
         {
+          q: "How do I sign up for RedotPay from Tunisia, and which card can I get?",
+          a: "Register in the RedotPay app, then pass the identity check: your original ID, valid for at least 3 more months, a face scan, your address and a short questionnaire. Then apply for the virtual card (10 USD, not refundable). RedotPay's help centre says it cannot ship physical cards to Tunisia (checked in December 2026). Being able to sign up does not change the law: residents who fund the card are exposed under the Tunisian exchange code.",
+        },
+        {
           q: "Is there a RedotPay promo code?",
           a: "Yes: the promo code j2eb5 gives a 5 USD welcome reward on a new RedotPay account, as RedotPay's sign-up page shows in October 2026. Enter the code when you register, because it cannot be added later. The reward must be used within 30 days and cannot pay the card fee, and fees, limits and plans are the same as a normal sign-up.",
         },
@@ -275,6 +279,8 @@ export const en: ArticleTranslation = {
         { label: "RedotPay: identity verification requirements", url: "https://helpcenter.redotpay.com/en/articles/10920717-identity-verification-requirements" },
         { label: "RedotPay: unsupported countries and regions", url: "https://helpcenter.redotpay.com/en/articles/10339263-redotpay-unsupported-countries-regions" },
         { label: "RedotPay: location-based access restrictions", url: "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions" },
+        { label: "RedotPay: card delivery restrictions", url: "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions" },
+        { label: "RedotPay: how to get a virtual card", url: "https://helpcenter.redotpay.com/en/articles/10721182-how-do-i-get-a-virtual-card" },
         { label: "RedotPay: Terms of Service", url: "https://www.redotpay.com/terms" },
         { label: "RedotPay: P2P Marketplace", url: "https://www.redotpay.com/p2p-marketplace" },
         { label: "RedotPay: withdrawing crypto to another wallet", url: "https://helpcenter.redotpay.com/en/articles/10339292-how-do-i-withdraw-crypto-from-redotpay-to-another-wallet-or-platform" },

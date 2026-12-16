@@ -8,7 +8,7 @@ export const ar: ArticleTranslation = {
   subtitle: "رسوم البطاقة والشحن عبر P2P والتحويل الآمن والوضع القانوني",
   seoTitle: "RedotPay في تونس 2026: الرمز الترويجي والرسوم وشحن P2P",
   metaDescription:
-    "شرح RedotPay في تونس: رسوم بطاقة Visa وسقوفها، وشحنها عبر P2P في RedotPay أو Binance، وكيف ترسل USDT بأمان، وماذا تقول مجلة الصرف التونسية عن ذلك.",
+    "هل يعمل RedotPay في تونس؟ التسجيل والتحقق من الهوية، والبطاقة الافتراضية أو الفعلية، والرسوم، والشحن عبر P2P وBinance، وماذا تقول مجلة الصرف التونسية.",
   imageAlt: "الكولوسيوم في روما وعلى جانبه علم إيطالي ضخم والحشود أمامه",
   keywords: ["RedotPay تونس", "الرمز الترويجي RedotPay", "ريدوت باي", "رسوم بطاقة RedotPay", "شحن RedotPay عبر P2P", "هل RedotPay قانوني في تونس", "شحن RedotPay من Binance P2P", "إرسال USDT إلى RedotPay بأمان"],
   summary:
@@ -241,6 +241,10 @@ export const ar: ArticleTranslation = {
           a: "نعم، تقنيًا: في أكتوبر 2026 لا توجد تونس في قائمة الجنسيات المستثناة ولا في قائمة المواقع المحجوبة لدى RedotPay، لذلك يمكن للمواطن التونسي التسجيل، دون ضمان القبول. أما قانونيًا، فلا يوجد قانون ولا منشور من البنك المركزي يرخّص للمقيم في تعبئة بطاقة عملات رقمية، لذلك فالمقيمون في تونس الذين يستعملون RedotPay معرّضون لأحكام مجلة الصرف التونسية (القانون 76-18).",
         },
         {
+          q: "كيف تسجّل في RedotPay وأنت في تونس، وأي بطاقة يمكنك الحصول عليها؟",
+          a: "سجّل في تطبيق RedotPay ثم أكمل التحقق من الهوية: وثيقة هويتك الأصلية وصالحة لمدة 3 أشهر أخرى على الأقل، ومسح للوجه، وعنوانك، واستبيان قصير. بعد ذلك اطلب البطاقة الافتراضية (10 USD غير قابلة للاسترجاع). ويذكر مركز المساعدة في RedotPay أنه لا يمكن إرسال البطاقات الفعلية إلى تونس (تم التحقق في ديسمبر 2026). وإمكانية التسجيل لا تغيّر القانون: فالمقيمون الذين يعبّئون البطاقة معرّضون لأحكام مجلة الصرف التونسية.",
+        },
+        {
           q: "هل يوجد رمز ترويجي لـ RedotPay؟",
           a: "نعم: الرمز الترويجي j2eb5 يمنحك مكافأة ترحيبية بقيمة 5 USD في حساب RedotPay جديد، كما تعرضه صفحة التسجيل في RedotPay في أكتوبر 2026. أدخل الرمز عند التسجيل لأنه لا يمكن إضافته بعد ذلك. يجب استعمال المكافأة خلال 30 يومًا ولا يمكن دفع معلوم البطاقة بها، والرسوم والسقوف والباقات هي نفسها كما في التسجيل العادي.",
         },
@@ -275,6 +279,8 @@ export const ar: ArticleTranslation = {
         { label: "RedotPay: شروط التحقق من الهوية", url: "https://helpcenter.redotpay.com/en/articles/10920717-identity-verification-requirements" },
         { label: "RedotPay: البلدان والمناطق غير المدعومة", url: "https://helpcenter.redotpay.com/en/articles/10339263-redotpay-unsupported-countries-regions" },
         { label: "RedotPay: قيود الدخول حسب الموقع", url: "https://helpcenter.redotpay.com/en/articles/14252906-location-based-access-restrictions" },
+        { label: "RedotPay: قيود توصيل البطاقة", url: "https://helpcenter.redotpay.com/en/articles/14255319-card-delivery-restrictions" },
+        { label: "RedotPay: الحصول على بطاقة افتراضية", url: "https://helpcenter.redotpay.com/en/articles/10721182-how-do-i-get-a-virtual-card" },
         { label: "RedotPay: شروط الاستعمال", url: "https://www.redotpay.com/terms" },
         { label: "RedotPay: P2P Marketplace", url: "https://www.redotpay.com/p2p-marketplace" },
         { label: "RedotPay: سحب العملات الرقمية إلى محفظة أخرى", url: "https://helpcenter.redotpay.com/en/articles/10339292-how-do-i-withdraw-crypto-from-redotpay-to-another-wallet-or-platform" },
