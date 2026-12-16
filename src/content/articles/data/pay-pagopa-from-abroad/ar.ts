@@ -259,6 +259,10 @@ export const ar: ArticleTranslation = {
           a: "1.50 يورو لإشعار حتى 248.50 يورو، و2.50 يورو فوق ذلك، حسب أرقام أكتوبر 2026. ويضيف PayPal حوالي 4% إذا حوّل العملة لحساب تونسي. عمولة pagoPA يحدّدها مزوّد الدفع وقد تتغير، لذلك تأكد من المجموع مع العمولة قبل أن تضغط على Paga.",
         },
         {
+          q: "ما هو Mooney في صفحة دفع pagoPA، وكم يكلّف مع PayPal؟",
+          a: "Mooney هو أحد مزوّدي الدفع الذين يمكنهم معالجة دفعك عبر PayPal في checkout.pagopa.it. لا تدفع في موقع Mooney نفسه: تختار PayPal، ثم تختار Mooney إذا ظهر لك. في ديسمبر 2026 تذكر pagoPA أن عمولة Mooney مع PayPal هي 1.50 يورو حتى 248.50 يورو، و2.50 يورو فوق ذلك. قارن المجموع مع المزوّدين الآخرين قبل أن تضغط على Paga.",
+        },
+        {
           q: "متى ترى الجامعة أنني دفعت عبر pagoPA؟",
           a: "غالبًا بعد بضعة أيام. تصادق جامعتك على الدفع في بوابتها الخاصة، فراجع Infostud أو Delphi بعد الدفع واحتفظ بوصل pagoPA. وإذا لم يظهر الدفع بعد أسبوع تقريبًا، أرسل الوصل إلى مكتب شؤون الطلبة: تنبّه Tor Vergata إلى أن عدم المصادقة على دفع الضريبة الجهوية يعني أنك غير مسجّل.",
         },
@@ -283,6 +287,7 @@ export const ar: ArticleTranslation = {
         { label: "pagoPA: اقتطاع المبلغ مع فشل الدفع", url: "https://assistenza.pagopa.gov.it/hc/it/articles/46234924012561" },
         { label: "pagoPA: لماذا يأخذ المزوّدون عمولة", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958813866769" },
         { label: "pagoPA: شفافية التكاليف", url: "https://www.pagopa.gov.it/it/cittadini/trasparenza-costi/" },
+        { label: "pagoPA: عمولات Mooney", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "PayPal إيطاليا: دفع pagoPA عبر PayPal", url: "https://www.paypal.com/it/digital-wallet/pagopa" },
         { label: "PayPal تونس: اتفاقية المستخدم", url: "https://www.paypal.com/tn/legalhub/paypal/useragreement-full?locale.x=en_TN" },
         { label: "PayPal تونس: رسوم الأفراد", url: "https://www.paypal.com/tn/digital-wallet/paypal-consumer-fees?locale.x=en_TN" },

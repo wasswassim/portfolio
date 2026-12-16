@@ -258,6 +258,10 @@ export const en: ArticleTranslation = {
           a: "EUR 1.50 for a notice up to EUR 248.50 and EUR 2.50 above, as of October 2026. PayPal adds about 4% if it converts the currency for a Tunisian account. The pagoPA fee is set by the payment provider and can change, so check the total with the fee included before you press Paga.",
         },
         {
+          q: "What is Mooney on the pagoPA checkout, and what does it cost with PayPal?",
+          a: "Mooney is one of the payment providers that can process your PayPal payment on checkout.pagopa.it. You do not pay on Mooney's own website: you choose PayPal, then pick Mooney if it is offered. As of December 2026, pagoPA lists Mooney's PayPal fee as EUR 1.50 up to EUR 248.50 and EUR 2.50 above. Compare the total with the other providers shown before you press Paga.",
+        },
+        {
           q: "How long until the university sees my pagoPA payment?",
           a: "Often a few days. Your university validates the payment on its own portal, so check Infostud or Delphi after paying and keep the pagoPA receipt. If the payment still does not appear after about a week, send the receipt to the student office: Tor Vergata warns that an unvalidated regional tax payment means you are not enrolled.",
         },
@@ -282,6 +286,7 @@ export const en: ArticleTranslation = {
         { label: "pagoPA: money debited but payment failed", url: "https://assistenza.pagopa.gov.it/hc/it/articles/46234924012561" },
         { label: "pagoPA: why providers charge fees", url: "https://assistenza.pagopa.gov.it/hc/it/articles/31958813866769" },
         { label: "pagoPA: cost transparency", url: "https://www.pagopa.gov.it/it/cittadini/trasparenza-costi/" },
+        { label: "pagoPA: Mooney fees", url: "https://www.pagopa.gov.it/it/prestatori-servizi-di-pagamento/elenco-PSP-attivi/32532.html" },
         { label: "PayPal Italy: paying pagoPA with PayPal", url: "https://www.paypal.com/it/digital-wallet/pagopa" },
         { label: "PayPal Tunisia: user agreement", url: "https://www.paypal.com/tn/legalhub/paypal/useragreement-full?locale.x=en_TN" },
         { label: "PayPal Tunisia: consumer fees", url: "https://www.paypal.com/tn/digital-wallet/paypal-consumer-fees?locale.x=en_TN" },
