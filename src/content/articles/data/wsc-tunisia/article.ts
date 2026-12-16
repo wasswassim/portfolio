@@ -9,7 +9,7 @@ export const wscTunisia: Article = {
   id: "wsc-tunisia",
   category: "studies",
   publishedAt: "2026-10-14",
-  updatedAt: "2026-10-14",
+  updatedAt: "2026-12-16",
   lastVerified: "2026-10-14",
   image: { src: "/blog/og-colosseum.jpg", width: 1200, height: 630 },
   translations: { en, fr, ar },
