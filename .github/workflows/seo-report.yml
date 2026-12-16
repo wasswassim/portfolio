@@ -7,7 +7,7 @@ name: SEO opportunity report
 
 on:
   schedule:
-    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+    - cron: "0 18 * * 0" # Sundays 18:00 UTC. GitHub often starts it hours late, and the weekly review reads it on Monday morning
   workflow_dispatch:
 
 permissions:
