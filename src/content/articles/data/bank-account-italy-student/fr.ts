@@ -252,6 +252,10 @@ export const fr: ArticleTranslation = {
           a: "Essayez d'abord une autre agence, de préférence près d'un campus : d'après mon expérience, la première agence ne connaissait souvent pas la procédure pour les étudiants non européens. Si les banques refusent encore, demandez un conto di base, le compte de base que la loi italienne garantit à toute personne en séjour régulier dans l'UE, et exigez le motif de tout refus par écrit : la Banque d'Italie attend des banques qu'elles expliquent leurs refus.",
         },
         {
+          q: "Peut-on ouvrir un compte bancaire italien en ligne ?",
+          a: "Oui, une fois que vous vivez en Italie, mais tout dépend de vos documents. Intesa Sanpaolo et sa banque mobile isybank demandent aux nouveaux clients qui ouvrent un compte en ligne de s'identifier avec un document italien, comme la carte d'identité électronique : avec un passeport tunisien, prévoyez d'ouvrir le compte Intesa en agence. Revolut s'ouvre dans l'application avec une adresse italienne et donne un IBAN italien. N26 accepte aussi les résidents en Italie, mais les documents acceptés dépendent de votre nationalité : vérifiez d'abord dans son application.",
+        },
+        {
           q: "Peut-on ouvrir un compte en Italie avant d'arriver ?",
           a: "En pratique, non, ni chez Intesa Sanpaolo ni chez Revolut : Intesa Sanpaolo exige un codice fiscale italien pour un étranger résidant en Italie, et Revolut n'accepte pas les résidents de Tunisie. L'inscription à Wise peut fonctionner en Tunisie, mais la carte Wise n'y est pas disponible : prévoyez d'ouvrir votre compte principal dans vos premières semaines à Rome.",
         },
@@ -268,6 +272,8 @@ export const fr: ArticleTranslation = {
         { label: "Intesa Sanpaolo : conto di base", url: "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/conti-e-libretti/conto-di-base.html" },
         { label: "Intesa Sanpaolo : fiche tarifaire du conto di base", url: "https://www.intesasanpaolo.com/content/dam/vetrina/trasparenza/it/Documenti/Doc/Pdf/FI/FI-Other/FI-1221.pdf" },
         { label: "isybank (groupe Intesa Sanpaolo)", url: "https://www.isybank.com/" },
+        { label: "isybank : FAQ sur l'ouverture d'un compte", url: "https://www.isybank.com/it/domande-frequenti.html" },
+        { label: "N26 : documents d'identité acceptés", url: "https://support.n26.com/en-eu/account-and-personal-details/verifying-my-identity/how-to-prove-my-identity" },
         { label: "Banque d'Italie : orientations sur le conto di base (5 août 2026)", url: "https://www.bancaditalia.it/media/notizia/orientamenti-di-vigilanza-di-tutela-sull-offerta-del-conto-di-base/" },
         { label: "Revolut : obtenir un IBAN italien", url: "https://help.revolut.com/it-IT/help/migration-to-italian-iban/question-getting-an-italian-iban/" },
         { label: "Revolut : pays acceptés", url: "https://help.revolut.com/en-US/help/profile-and-plan/profile-plan/verifying-identity/what-countries-are-supported/" },
