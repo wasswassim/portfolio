@@ -251,7 +251,7 @@ export const en: ArticleTranslation = {
         "**Previous work certificates,** especially when experience is part of the offer's requirements.",
         "**Proof of work experience,** such as official documents showing employment dates when they are required.",
         "**Criminal record certificate** when requested.",
-        "**Professional driving licence** for some transport and driving jobs.",
+        "**Professional driving licence** for some transport and driving jobs. Once you live in Italy, see [how to convert a Tunisian driving licence](article:convert-tunisian-driving-licence-italy).",
       ],
     },
     {

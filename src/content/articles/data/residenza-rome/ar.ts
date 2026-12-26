@@ -34,7 +34,7 @@ export const ar: ArticleTranslation = {
     { type: "h2", id: "why-residenza", text: "1. هل يحتاج الطالب إلى الـ residenza في روما؟" },
     {
       type: "p",
-      text: "الـ residenza ليست شرطًا صارمًا للطالب في روما، لكنها مفيدة إذا كنت ستبقى طوال دراستك. الـ residenza (*iscrizione anagrafica*) تعني أن بلدية روما تسجّل مسكنك المعتاد (*dimora abituale*) في anagrafe. والـ residenza تختلف عن Permesso di soggiorno الذي تطلبه أولًا: راجع [كيف تطلب بطاقة الإقامة للدراسة في إيطاليا](article:arriving-in-rome#residence-permit). تسجيل الـ residenza في anagrafe روما مهم لثلاثة أسباب:",
+      text: "الـ residenza ليست شرطًا صارمًا للطالب في روما، لكنها مفيدة إذا كنت ستبقى طوال دراستك. الـ residenza (*iscrizione anagrafica*) تعني أن بلدية روما تسجّل مسكنك المعتاد (*dimora abituale*) في anagrafe. والـ residenza تختلف عن Permesso di soggiorno الذي تطلبه أولًا: راجع [كيف تطلب بطاقة الإقامة للدراسة في إيطاليا](article:arriving-in-rome#residence-permit). تسجيل الـ residenza في anagrafe روما مهم لأربعة أسباب:",
     },
     {
       type: "ul",
@@ -42,6 +42,7 @@ export const ar: ArticleTranslation = {
         "بصفتك مقيمًا، يمكنك الحصول على شهادات من anagrafe وعلى بطاقة الهوية الإلكترونية (CIE).",
         "مع الـ residenza يصبح واضحًا إلى أي دائرة ASL تنتمي في الخدمة الصحية الوطنية.",
         "القانون يطلب التصريح بالانتقال خلال **20 يومًا** (DPR 223/1989، الفصل 13)، والتصريح مجاني.",
+        "من تاريخ الـ residenza تبدأ أيضًا آجال [تحويل رخصة السياقة التونسية في إيطاليا](article:convert-tunisian-driving-licence-italy).",
       ],
     },
     {

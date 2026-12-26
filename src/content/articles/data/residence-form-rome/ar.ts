@@ -80,7 +80,7 @@ export const ar: ArticleTranslation = {
         ["Posizione nella professione", "اتركه فارغًا إذا كنت لا تعمل."],
         ["Condizione non professionale", "اشطب **Studente** (الخانة 2)."],
         ["Titolo di studio", "أعلى شهادة **تحصلت عليها فعلًا**، وليس الشهادة التي تدرس من أجلها."],
-        ["من Patente إلى Ciclomotori", "اترك كل شيء فارغًا. هذا الجزء خاص برخص السياقة الإيطالية والسيارات ذات اللوحات الإيطالية."],
+        ["من Patente إلى Ciclomotori", "اترك كل شيء فارغًا. هذا الجزء خاص برخص السياقة الإيطالية والسيارات ذات اللوحات الإيطالية. أما الرخصة التونسية فاطّلع على [كيفية تحويلها في إيطاليا](article:convert-tunisian-driving-licence-italy)."],
       ],
     },
     {

@@ -79,7 +79,7 @@ export const en: ArticleTranslation = {
         ["Posizione nella professione", "Leave it blank if you do not work."],
         ["Condizione non professionale", "Tick **Studente** (box 2)."],
         ["Titolo di studio", "The highest degree you have **already completed**, not the one you are studying for."],
-        ["Patente down to Ciclomotori", "Leave all of it blank. It is only for Italian driving licences and vehicles with Italian plates."],
+        ["Patente down to Ciclomotori", "Leave all of it blank. It is only for Italian driving licences and vehicles with Italian plates. For a Tunisian licence, see [how to convert it in Italy](article:convert-tunisian-driving-licence-italy)."],
       ],
     },
     {

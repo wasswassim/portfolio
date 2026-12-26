@@ -79,7 +79,7 @@ export const fr: ArticleTranslation = {
         ["Posizione nella professione", "Laissez vide si vous ne travaillez pas."],
         ["Condizione non professionale", "Cochez **Studente** (case 2)."],
         ["Titolo di studio", "Le diplôme le plus élevé que vous avez **déjà obtenu**, pas celui que vous préparez."],
-        ["De Patente à Ciclomotori", "Laissez tout vide. C'est seulement pour les permis italiens et les véhicules immatriculés en Italie."],
+        ["De Patente à Ciclomotori", "Laissez tout vide. C'est seulement pour les permis italiens et les véhicules immatriculés en Italie. Pour un permis tunisien, voyez [comment le convertir en Italie](article:convert-tunisian-driving-licence-italy)."],
       ],
     },
     {

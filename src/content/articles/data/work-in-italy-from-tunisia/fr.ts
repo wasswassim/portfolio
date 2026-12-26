@@ -251,7 +251,7 @@ export const fr: ArticleTranslation = {
         "**Attestations de travail précédentes,** surtout lorsque l'expérience fait partie des conditions de l'offre.",
         "**Preuve de l'expérience professionnelle,** par exemple des documents officiels attestant les dates d'emploi lorsqu'ils sont exigés.",
         "**Casier judiciaire** lorsqu'il est demandé.",
-        "**Permis de conduire professionnel** pour certains postes de transport et de conduite.",
+        "**Permis de conduire professionnel** pour certains postes de transport et de conduite. Une fois en Italie, voyez [comment convertir un permis de conduire tunisien](article:convert-tunisian-driving-licence-italy).",
       ],
     },
     {

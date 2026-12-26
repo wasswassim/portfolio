@@ -253,6 +253,17 @@ export const FEES = {
     amount: 600, currency: "EUR", per: "year",
     sourceUrl: "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-26-27-con-EC.pdf", lastVerified: V,
   },
+  // Converting a non-EU driving licence (tariff N003, paid with pagoPA)
+  "licence-conversion-rights": {
+    label: { en: "Motorizzazione fee (diritti)", fr: "Droits de la Motorizzazione (diritti)", ar: "معلوم الـ Motorizzazione (diritti)" },
+    amount: 10.2, currency: "EUR", per: "once",
+    sourceUrl: "https://www.mit.gov.it/conversione-patente-estera", lastVerified: "2026-12-26",
+  },
+  "licence-conversion-stamps": {
+    label: { en: "Stamp duty (bolli)", fr: "Timbres fiscaux (bolli)", ar: "الطوابع الجبائية (bolli)" },
+    amount: 32, currency: "EUR", per: "once",
+    sourceUrl: "https://www.mit.gov.it/conversione-patente-estera", lastVerified: "2026-12-26",
+  },
 } satisfies Record<string, Fee>;
 
 export type FeeId = keyof typeof FEES;

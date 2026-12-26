@@ -33,7 +33,7 @@ export const en: ArticleTranslation = {
     { type: "h2", id: "why-residenza", text: "1. Do you need residenza as a student in Rome?" },
     {
       type: "p",
-      text: "Residenza is not strictly required for a student in Rome, but it is useful if you stay for your whole degree. Residenza (*iscrizione anagrafica*) means the Comune di Roma records your usual home (*dimora abituale*) at the anagrafe. Residenza is different from the permesso di soggiorno, which you request first. See [how to apply for the residence permit for study in Italy](article:arriving-in-rome#residence-permit). Registering residenza at the Rome anagrafe matters for three reasons:",
+      text: "Residenza is not strictly required for a student in Rome, but it is useful if you stay for your whole degree. Residenza (*iscrizione anagrafica*) means the Comune di Roma records your usual home (*dimora abituale*) at the anagrafe. Residenza is different from the permesso di soggiorno, which you request first. See [how to apply for the residence permit for study in Italy](article:arriving-in-rome#residence-permit). Registering residenza at the Rome anagrafe matters for four reasons:",
     },
     {
       type: "ul",
@@ -41,6 +41,7 @@ export const en: ArticleTranslation = {
         "As a resident, you can request anagrafe certificates and the electronic identity card (CIE).",
         "Residenza makes your ASL district clear for the national health service.",
         "The law asks you to declare a move within **20 days** (DPR 223/1989, art. 13), and the declaration is free.",
+        "The residenza date also starts the time limits to [convert a Tunisian driving licence in Italy](article:convert-tunisian-driving-licence-italy).",
       ],
     },
     {
