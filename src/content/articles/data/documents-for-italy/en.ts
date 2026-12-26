@@ -167,7 +167,7 @@ export const en: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "The exact list of family economic papers is in the [DiSCo family documents section](article:lazio-disco-scholarship#family-documents), and the full visa checklist is in the [student visa documents section](article:italy-student-visa#visa-documents). Start the family papers together with your diplomas, as they go through the same offices.",
+      text: "The exact list of family economic papers is in the [DiSCo family documents section](article:lazio-disco-scholarship#family-documents), and the full visa checklist is in the [student visa documents section](article:italy-student-visa#visa-documents). Start the family papers together with your diplomas, as they go through the same offices. For the office that issues each family paper, see [the documents for the ISEE parificato](article:isee-parificato-documents).",
     },
 
     { type: "h2", id: "order-of-operations", text: "6. In what order should you prepare your documents for Italy?" },

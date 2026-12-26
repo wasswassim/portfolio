@@ -130,7 +130,7 @@ export const ar: ArticleTranslation = {
 
     {
       type: "p",
-      text: "بعد أن يكون لديك عقد كراء ووصل الإقامة، يمكنك أيضًا تسجيل إقامتك في الـ anagrafe بروما، وهي خطوة منفصلة مشروحة في [كيف تطلب الريزيدنزا في روما](article:residenza-rome).",
+      text: "بعد أن يكون لديك عقد كراء ووصل الإقامة، يمكنك أيضًا تسجيل إقامتك في الـ anagrafe بروما، وهي خطوة منفصلة مشروحة في [كيف تطلب الريزيدنزا في روما](article:residenza-rome). أما الاستمارة نفسها فاتبع فيها [دليل ملء dichiarazione di residenza خانة بخانة](article:residence-form-rome).",
     },
 
     { type: "h2", id: "codice-fiscale", text: "3. كيف يحصل الطالب على codice fiscale في إيطاليا؟" },

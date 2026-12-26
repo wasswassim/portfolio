@@ -128,7 +128,7 @@ export const ar: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "يستعمل أغلب الطلبة منحة الاستقرار التي يسمح بها البنك المركزي لأسابيعهم الأولى: اطّلع على [ميزانية الشهر الأول في روما](article:arriving-in-rome#first-month-budget).",
+      text: "يستعمل أغلب الطلبة منحة الاستقرار التي يسمح بها البنك المركزي لأسابيعهم الأولى: اطّلع على [ميزانية الشهر الأول في روما](article:arriving-in-rome#first-month-budget). ولكامل السنة، اطّلع على [ميزانية السنة الأولى للطالب في روما](article:first-year-budget).",
     },
     {
       type: "callout",

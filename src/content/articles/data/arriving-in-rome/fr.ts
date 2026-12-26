@@ -129,7 +129,7 @@ export const fr: ArticleTranslation = {
 
     {
       type: "p",
-      text: "Une fois que vous avez un bail et le récépissé de votre permis, vous pouvez aussi déclarer votre résidence à l'anagrafe de Rome, une démarche à part expliquée dans [comment demander la residenza à Rome](article:residenza-rome).",
+      text: "Une fois que vous avez un bail et le récépissé de votre permis, vous pouvez aussi déclarer votre résidence à l'anagrafe de Rome, une démarche à part expliquée dans [comment demander la residenza à Rome](article:residenza-rome). Pour le formulaire lui-même, suivez [le guide case par case de la dichiarazione di residenza](article:residence-form-rome).",
     },
 
     { type: "h2", id: "codice-fiscale", text: "3. Comment obtenir un codice fiscale quand on est étudiant en Italie ?" },

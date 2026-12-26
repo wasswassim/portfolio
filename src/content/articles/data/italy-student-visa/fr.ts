@@ -127,7 +127,7 @@ export const fr: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "L'allocation d'installation de la BCT sert à la plupart des étudiants pour leurs premières semaines : voyez le [budget du premier mois à Rome](article:arriving-in-rome#first-month-budget).",
+      text: "L'allocation d'installation de la BCT sert à la plupart des étudiants pour leurs premières semaines : voyez le [budget du premier mois à Rome](article:arriving-in-rome#first-month-budget). Pour les douze mois, voyez [le budget de la première année d'études à Rome](article:first-year-budget).",
     },
     {
       type: "callout",
