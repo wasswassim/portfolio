@@ -17,6 +17,16 @@ export const fr: Dictionary = {
   footerNav: { label: "Menu du site", home: "Accueil", skills: "Compétences", about: "À propos", work: "Projets", contact: "Contact", blog: "Blog", privacy: "Confidentialité" },
   footer: { rights: "Wassim Gatri. Tous droits réservés.", builtBy: "Écrit par Wassim Gatri" },
   notFound: { title: "Page introuvable", body: "Cette page n'existe pas ou a été déplacée.", cta: "Retour au blog" },
+  topics: {
+    title: "Parcourir par thème",
+    guides: (n: number) => `${n} guide${n > 1 ? "s" : ""}`,
+    searchIntro: "Tapez une question ou un mot-clé ci-dessous : le meilleur guide apparaît en premier, quel que soit son thème.",
+    more: "Autres guides",
+    seoTitle: "Guides Europe, crypto et IA | Wassim Gatri",
+    metaDescription: "Guides pratiques de Wassim Gatri : étudier et travailler en Europe pour les Tunisiens, comprendre Bitcoin et Solana, créer des apps avec l'IA.",
+    heading: "Guides pratiques : l'Europe, la crypto et la création d'apps avec l'IA",
+    lead: "J'écris sur ce que je vis et ce que je fais : étudier et travailler en Europe quand on est tunisien, comprendre Bitcoin et Solana, et créer des applications sûres avec l'IA. Chaque guide cite ses sources, pour que vous puissiez tout vérifier.",
+  },
   categories: {
     documents: "Documents",
     work: "Travail",
@@ -24,5 +34,11 @@ export const fr: Dictionary = {
     language: "Langue",
     "daily-life": "Vie quotidienne",
     money: "Argent",
+    bitcoin: "Bitcoin",
+    solana: "Solana",
+    "crypto-basics": "Bases de la crypto",
+    "ai-coding": "Coder avec l'IA",
+    architecture: "Architecture",
+    security: "Sécurité",
   },
 };

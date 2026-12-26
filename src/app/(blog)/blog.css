@@ -207,8 +207,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   border-block-end: 1px solid var(--border); transition: padding-inline-start 0.3s ease;
 }
 .blog-card a:hover { padding-inline-start: 0.9rem; }
-.blog-card h2, .blog-card h3 { font-family: var(--font-display); font-size: clamp(1.3rem, 3.4vw, 1.9rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
-:lang(ar) .blog-card h2, :lang(ar) .blog-card h3 { letter-spacing: 0; line-height: 1.5; }
+.blog-card h2, .blog-card h3, .blog-card h4 { font-family: var(--font-display); font-size: clamp(1.3rem, 3.4vw, 1.9rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+:lang(ar) .blog-card h2, :lang(ar) .blog-card h3, :lang(ar) .blog-card h4 { letter-spacing: 0; line-height: 1.5; }
 /* Blog list: one card per post, 1 column on phones, 2 from 40rem, 3 from 64rem */
 .blog-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; border-block-start: 0; }
 .blog-cards .blog-card a {
@@ -218,7 +218,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 .blog-cards .blog-card a:hover { padding-inline-start: 1.4rem; border-color: #334155; transform: translateY(-3px); }
 .blog-cards .blog-card a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.blog-cards .blog-card h2, .blog-cards .blog-card h3 { font-size: clamp(1.02rem, 2vw, 1.15rem); line-height: 1.35; font-weight: 600; }
+.blog-cards .blog-card h2, .blog-cards .blog-card h3, .blog-cards .blog-card h4 { font-size: clamp(1.02rem, 2vw, 1.15rem); line-height: 1.35; font-weight: 600; }
 .blog-card[hidden] { display: none; }
 .blog-cards .blog-card p { font-size: 0.92rem; flex: 1; }
 .blog-cards .blog-card .blog-meta:last-child { color: var(--accent); }
@@ -289,6 +289,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .blog-section-title { font-family: var(--font-display); font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; margin-block: clamp(2rem, 5vw, 3rem) 1rem; }
 :lang(ar) .blog-section-title { letter-spacing: 0; line-height: 1.5; }
 .blog-between[hidden] { display: none; }
+/* Topic pages (/blog/topic/...): country heading, then one block of cards per series */
+.blog-topic-h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); line-height: 1.15; }
+:lang(ar) .blog-topic-h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); line-height: 1.35; }
+.blog-eyebrow a { display: inline-block; padding-block: 0.3rem; color: inherit; text-decoration: underline; text-underline-offset: 0.25em; }
+.blog-topic-nav { margin-block-start: 1.5rem; }
+.blog-chip-link { display: inline-flex; align-items: center; color: inherit; text-decoration: none; }
+.blog-topic-section { scroll-margin-block-start: 5rem; }
+.blog-topic-section .blog-list { margin-block-start: 0; }
+.blog-topic-country { margin-block-start: clamp(2.5rem, 6vw, 4rem); padding-block-end: 0.6rem; border-block-end: 1px solid var(--border);
+  font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; }
 .blog-landing-faq { margin-block-end: 1rem; }
 /* Persona rows: photo next to the text, in the width of the ask box. Stacked on phones, the photo
    alternates sides from 40rem. Plain rows split by a line, so they read differently from the guide cards. */

@@ -3,7 +3,7 @@ import { LANGS, DEFAULT_LANG, DIR, LANG_LABEL, LOCALE, type Lang } from "@/lib/i
 import { langStaticParams, toLang, type LangPageProps as Props } from "@/lib/i18n/params";
 import { getDictionary } from "@/lib/i18n";
 import { articlePath, blogPath, languageAlternates, preferredPath } from "@/lib/i18n/routes";
-import { articlesForLang, langsWithArticles, resolveArticleLink, seriesPosition } from "@/content/articles";
+import { articlesForLang, langsWithArticles, multiTopic, resolveArticleLink, seriesPosition } from "@/content/articles";
 import { stripMarkup } from "@/content/articles/blocks";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { SITE_NAME } from "@/lib/seo/site";
@@ -12,12 +12,16 @@ import BlogHeader from "@/components/blog/BlogHeader";
 import BlogFooter from "@/components/blog/BlogFooter";
 import BidiText from "@/components/blog/BidiText";
 import BlogCardList, { type BlogCardItem } from "@/components/blog/BlogCardList";
+import BlogTopics from "@/components/blog/BlogTopics";
 import BlogPersonas from "@/components/blog/BlogPersonas";
 import BlogFaq from "@/components/blog/BlogFaq";
 import type { ArticleTranslation } from "@/content/articles/types";
 import type { SearchDoc } from "@/lib/blog-search";
 
 export const dynamicParams = false;
+
+/** The index introduces Italy while it is the only topic, then every topic. */
+const introOf = (lang: Lang) => (multiTopic(lang) ? getDictionary(lang).topics : getDictionary(lang).landing);
 
 // Markdown to plain text for the search index: links keep their anchor, emphasis marks go
 const plain = (s: string) => s.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "");
@@ -49,15 +53,15 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const lang = toLang((await params).lang);
-  const dict = getDictionary(lang);
+  const intro = introOf(lang);
   // Only languages with articles are alternates; an empty language landing is kept out of the index
   const live = langsWithArticles();
   const pathFor = (l: Lang) => (live.includes(l) ? blogPath(l) : null);
   const meta = buildMetadata({
     lang,
     path: blogPath(lang),
-    title: dict.landing.seoTitle,
-    description: dict.landing.metaDescription,
+    title: intro.seoTitle,
+    description: intro.metaDescription,
     languages: languageAlternates(pathFor, preferredPath(pathFor, blogPath(DEFAULT_LANG))),
   });
   return live.includes(lang) ? meta : { ...meta, robots: { index: false, follow: true } };
@@ -66,6 +70,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BlogLandingPage({ params }: Props) {
   const lang = toLang((await params).lang);
   const dict = getDictionary(lang);
+  const intro = introOf(lang);
   const items = articlesForLang(lang);
   // With nothing in this language yet, point readers at the other editions instead of a dead end
   const others = items.length === 0
@@ -85,8 +90,8 @@ export default async function BlogLandingPage({ params }: Props) {
         <section className="blog-hero">
           <div className="blog-hero-inner">
             <p className="blog-eyebrow"><BidiText lang={lang}>{dict.blogName}</BidiText></p>
-            <h1 className="blog-h1"><BidiText lang={lang}>{dict.landing.heading}</BidiText></h1>
-            <p className="blog-lead"><BidiText lang={lang}>{dict.landing.lead}</BidiText></p>
+            <h1 className="blog-h1"><BidiText lang={lang}>{intro.heading}</BidiText></h1>
+            <p className="blog-lead"><BidiText lang={lang}>{intro.lead}</BidiText></p>
           </div>
           <a
             className="blog-hero-credit"
@@ -99,6 +104,7 @@ export default async function BlogLandingPage({ params }: Props) {
         </section>
 
         <div className="blog-main">
+        <BlogTopics lang={lang} dict={dict} />
         {items.length === 0 ? (
           <>
             <p className="blog-lead" style={{ marginBlockStart: "2.5rem" }}>{dict.landing.empty}</p>
@@ -142,7 +148,7 @@ export default async function BlogLandingPage({ params }: Props) {
                 search: searchDoc(translation, [category, part ?? ""]),
               };
             })}
-            labels={{ ...dict.landing.search, read: dict.landing.read, allGuides: dict.landing.allGuides }}
+            labels={{ ...dict.landing.search, ...(multiTopic(lang) ? { intro: dict.topics.searchIntro } : {}), read: dict.landing.read, allGuides: dict.landing.allGuides }}
             between={<BlogPersonas lang={lang} dict={dict} />}
           />
         )}
@@ -153,7 +159,7 @@ export default async function BlogLandingPage({ params }: Props) {
       <JsonLd
         data={[
           personLd(),
-          blogLd(lang, blogPath(lang), dict.blogName, dict.landing.metaDescription),
+          blogLd(lang, blogPath(lang), dict.blogName, intro.metaDescription),
           breadcrumbLd([
             { name: SITE_NAME, path: "/" },
             { name: dict.blogName, path: blogPath(lang) },
@@ -163,8 +169,8 @@ export default async function BlogLandingPage({ params }: Props) {
                 collectionPageLd({
                   lang,
                   path: blogPath(lang),
-                  name: dict.landing.heading,
-                  description: dict.landing.metaDescription,
+                  name: intro.heading,
+                  description: intro.metaDescription,
                   // Same order as the cards
                   items: items.map(({ translation }) => ({ name: translation.title, path: articlePath(lang, translation.slug) })),
                 }),

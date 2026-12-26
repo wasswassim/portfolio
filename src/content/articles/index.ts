@@ -23,6 +23,7 @@ import { residenceFormRome } from "./data/residence-form-rome/article";
 import { iseeParificatoDocuments } from "./data/isee-parificato-documents/article";
 import { convertTunisianDrivingLicenceItaly } from "./data/convert-tunisian-driving-licence-italy/article";
 import { SERIES, type Series } from "./series";
+import { COUNTRIES, DEFAULT_COUNTRY, EUROPE_TOPIC, TOPICS, topicOfCategory, type CountryId, type Topic, type TopicId } from "./topics";
 import type { Article, ArticleTranslation } from "./types";
 
 // One file per article under ./data; add it to this list to publish it.
@@ -49,6 +50,13 @@ export const ARTICLES: readonly Article[] = [
   iseeParificatoDocuments,
   convertTunisianDrivingLicenceItaly,
 ];
+
+// Countries group the Europe topic only, so a country on any other post is a mistake.
+for (const article of ARTICLES) {
+  if (article.country && topicOfCategory(article.category).id !== EUROPE_TOPIC) {
+    throw new Error(`Article "${article.id}": only posts of the Europe topic have a country`);
+  }
+}
 
 // Fail the build on content mistakes: duplicate heading ids would break the table of
 // contents and in-page links.
@@ -209,6 +217,57 @@ export function articlesForLang(lang: Lang): { article: Article; translation: Ar
       groupId(a.article).localeCompare(groupId(b.article)) ||
       partIndex(a.article) - partIndex(b.article),
   );
+}
+
+/** Topics with at least one post in this language, in display order. */
+export function liveTopics(lang: Lang): (Topic & { id: TopicId })[] {
+  return TOPICS.filter((topic) => articlesForTopic(lang, topic.id).length > 0);
+}
+
+/** True once two topics have posts: topic pages are then linked, indexed and in the sitemap. */
+export function multiTopic(lang: Lang): boolean {
+  return liveTopics(lang).length > 1;
+}
+
+/** Whether a topic's page in this language is linked and indexed. Used by its hreflang, the switcher and the sitemap. */
+export function topicIndexed(lang: Lang, topicId: TopicId): boolean {
+  return multiTopic(lang) && articlesForTopic(lang, topicId).length > 0;
+}
+
+/** Posts of one topic, in the same order as articlesForLang. */
+export function articlesForTopic(lang: Lang, topicId: TopicId): { article: Article; translation: ArticleTranslation }[] {
+  return articlesForLang(lang).filter(({ article }) => topicOfCategory(article.category).id === topicId);
+}
+
+export type TopicGroup = { id: string; title: string | null; posts: { article: Article; translation: ArticleTranslation }[] };
+export type TopicSection = { country: CountryId | null; name: string | null; groups: TopicGroup[] };
+
+/**
+ * A topic page's posts: one section per country (Europe topic) or a single unnamed one, each split
+ * into its series in display order. Posts outside a series come last, in a group without a title.
+ */
+export function topicSections(lang: Lang, topicId: TopicId): TopicSection[] {
+  const posts = articlesForTopic(lang, topicId);
+  const groupsOf = (list: typeof posts): TopicGroup[] => {
+    const groups = new Map<string, TopicGroup>();
+    const rest: TopicGroup = { id: "more", title: null, posts: [] };
+    for (const post of list) {
+      const series = seriesOfArticle.get(post.article.id);
+      if (!series) {
+        rest.posts.push(post);
+        continue;
+      }
+      const group = groups.get(series.id) ?? { id: series.id, title: (series.topic ?? series.title)[lang], posts: [] };
+      group.posts.push(post);
+      groups.set(series.id, group);
+    }
+    return [...groups.values(), ...(rest.posts.length ? [rest] : [])];
+  };
+  if (topicId !== EUROPE_TOPIC) return posts.length ? [{ country: null, name: null, groups: groupsOf(posts) }] : [];
+  return (Object.keys(COUNTRIES) as CountryId[]).flatMap((country) => {
+    const list = posts.filter(({ article }) => (article.country ?? DEFAULT_COUNTRY) === country);
+    return list.length ? [{ country, name: COUNTRIES[country][lang], groups: groupsOf(list) }] : [];
+  });
 }
 
 /** Languages that have at least one published article (empty language landings stay out of the sitemap and hreflang). */

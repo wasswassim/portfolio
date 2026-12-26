@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LANGS, DEFAULT_LANG, LOCALE, isLang, type Lang } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
-import { aboutPath, articlePath, blogPath, languageAlternates, preferredPath } from "@/lib/i18n/routes";
-import { allArticleParams, articleBySlug, formerArticleParams, seriesPosition, slugForFormerSlug } from "@/content/articles";
+import { aboutPath, articlePath, blogPath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
+import { allArticleParams, articleBySlug, formerArticleParams, multiTopic, seriesPosition, slugForFormerSlug } from "@/content/articles";
+import { topicOfCategory } from "@/content/articles/topics";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { JsonLd, personLd, blogPostingLd, breadcrumbLd, faqLd, videoLd } from "@/lib/seo/jsonld";
 import { faqPairsOf, hasReferral, headingsOf, readingMinutes, sourcesOf, videosOf, wordCountOf } from "@/content/articles/blocks";
@@ -105,6 +106,8 @@ export default async function ArticlePage(props: Props) {
   const headings = headingsOf(translation.body).filter((h) => h.level === 2);
   const faq = faqLd(faqPairsOf([...translation.body, ...guide]));
   const series = seriesPosition(article, lang);
+  const topic = topicOfCategory(article.category);
+  const linkTopic = multiTopic(lang);
   const referral = hasReferral([...translation.body, ...guide]);
   const videos = videosOf([...translation.body, ...guide])
     .map((v) => videoLd(v))
@@ -122,7 +125,10 @@ export default async function ArticlePage(props: Props) {
                 <span className="blog-arrow" aria-hidden="true">→</span>
                 {dict.article.back}
               </a>
-              <p className="blog-eyebrow" style={{ marginBlockStart: "1.5rem" }}>{dict.categories[article.category]}</p>
+              <p className="blog-eyebrow" style={{ marginBlockStart: "1.5rem" }}>
+                {linkTopic && <><a href={topicPath(lang, topic.id)}>{topic.name[lang]}</a> <span aria-hidden="true">/</span> </>}
+                {dict.categories[article.category]}
+              </p>
               <h1 className="blog-h1">
                 <BidiText lang={lang}>{translation.title}</BidiText>
               </h1>
@@ -154,7 +160,7 @@ export default async function ArticlePage(props: Props) {
             <SideColumn>
               <RatingBadge lang={lang} />
               <GuideCard summary={translation.summary} headings={headings} guide={guide} lang={lang} dict={dict} />
-              <OfferButtons lang={lang} dict={dict} />
+              <OfferButtons lang={lang} dict={dict} topicId={topic.id} />
               <NewsletterCard lang={lang} dict={dict} idPrefix="newsletter-side" className="blog-newsletter--side" />
               {articleHasAds(article.id) && <AdSlot kind="side" />}
             </SideColumn>
@@ -189,6 +195,7 @@ export default async function ArticlePage(props: Props) {
           breadcrumbLd([
             { name: SITE_NAME, path: "/" },
             { name: dict.blogName, path: blogPath(lang) },
+            ...(linkTopic ? [{ name: topic.name[lang], path: topicPath(lang, topic.id) }] : []),
             // Parts after the first sit under their series hub
             ...(series && series.part > 1
               ? [{ name: series.hub.translation.title, path: articlePath(lang, series.hub.translation.slug) }]

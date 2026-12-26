@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { LANGS } from "@/lib/i18n/config";
-import { aboutPath, articlePath, blogPath, homePath, languageAlternates, preferredPath } from "@/lib/i18n/routes";
-import { ARTICLES, langsWithArticles } from "@/content/articles";
+import { aboutPath, articlePath, blogPath, homePath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
+import { ARTICLES, articlesForTopic, langsWithArticles, topicIndexed } from "@/content/articles";
+import { TOPICS } from "@/content/articles/topics";
 import { absoluteUrl } from "@/lib/seo/site";
 
 export const dynamic = "force-static";
@@ -24,6 +25,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestUpdate,
       alternates: { languages: landingAlternates },
     });
+  }
+
+  // Topic pages, once more than one topic has posts (until then they repeat the blog index)
+  for (const topic of TOPICS) {
+    const pathFor = (l: (typeof LANGS)[number]) => (topicIndexed(l, topic.id) ? topicPath(l, topic.id) : null);
+    const languages = absAll(languageAlternates(pathFor, preferredPath(pathFor, blogPath("en"))));
+    for (const lang of LANGS) {
+      const path = pathFor(lang);
+      if (!path) continue;
+      const lastModified = articlesForTopic(lang, topic.id).map(({ article }) => article.updatedAt).sort().at(-1);
+      entries.push({ url: abs(path), lastModified, alternates: { languages } });
+    }
   }
 
   // Author page (E-E-A-T): every byline links to it
