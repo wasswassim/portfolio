@@ -17,6 +17,17 @@ export const en = {
   footerNav: { label: "Site menu", home: "Home", skills: "Skills", about: "About", work: "Work", contact: "Contact", blog: "Blog", privacy: "Privacy" },
   footer: { rights: "Wassim Gatri. All rights reserved.", builtBy: "Written by Wassim Gatri" },
   notFound: { title: "Page not found", body: "This page doesn't exist or has moved.", cta: "Back to the blog" },
+  // Used once two topics have posts (multiTopic): the blog index then introduces all of them
+  topics: {
+    title: "Browse by topic",
+    guides: (n: number) => `${n} guide${n === 1 ? "" : "s"}`,
+    searchIntro: "Type a question or a keyword below and the best guide comes up first, whichever topic it belongs to.",
+    more: "More guides",
+    seoTitle: "Study in Europe, Crypto and AI Guides | Wassim Gatri",
+    metaDescription: "Practical guides by Wassim Gatri: studying and working in Europe for Tunisians, Bitcoin and Solana explained, and building apps with AI the right way.",
+    heading: "Practical guides on Europe, crypto and building with AI",
+    lead: "I write about what I live and work on: studying and working in Europe as a Tunisian, how Bitcoin and Solana work, and building safe apps with AI. Each guide lists its sources, so you can check every fact yourself.",
+  },
   categories: {
     documents: "Documents",
     work: "Work",
@@ -24,6 +35,12 @@ export const en = {
     language: "Language",
     "daily-life": "Daily life",
     money: "Money",
+    bitcoin: "Bitcoin",
+    solana: "Solana",
+    "crypto-basics": "Crypto basics",
+    "ai-coding": "AI coding",
+    architecture: "Architecture",
+    security: "Security",
   } satisfies Record<CategoryId, string>,
 };
 

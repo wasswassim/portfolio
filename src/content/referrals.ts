@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/i18n/config";
+import type { TopicId } from "@/content/articles/topics";
 
 /**
  * Referral (affiliate) links, in one place. Articles reference a provider id through a
@@ -26,6 +27,8 @@ export type Referral = {
   brand: { bg: string; fg: string; button: string; buttonText: string };
   /** Articles allowed to show this link (checked by scripts/check-articles.mjs) */
   articles: string[];
+  /** Topics whose posts show this partner's button in the side column */
+  topics: readonly TopicId[];
 };
 
 export const REFERRALS = {
@@ -50,6 +53,7 @@ export const REFERRALS = {
     logo: "/blog/brand/logo-redotpay.webp",
     brand: { bg: "#fdecee", fg: "#2b0a0d", button: "#e6323e", buttonText: "#ffffff" },
     articles: ["redotpay-tunisia", "international-card-tunisia", "wsc-tunisia"],
+    topics: ["study-work-europe", "crypto"],
   },
   revolut: {
     name: "Revolut",
@@ -67,6 +71,7 @@ export const REFERRALS = {
     logo: "/blog/brand/logo-revolut.webp",
     brand: { bg: "#eef1ff", fg: "#191c1f", button: "#191c1f", buttonText: "#ffffff" },
     articles: ["bank-account-italy-student"],
+    topics: ["study-work-europe"],
   },
   wise: {
     name: "Wise",
@@ -88,6 +93,7 @@ export const REFERRALS = {
     logo: "/blog/brand/logo-wise.webp",
     brand: { bg: "#efffe3", fg: "#163300", button: "#9fe870", buttonText: "#163300" },
     articles: ["bank-account-italy-student"],
+    topics: ["study-work-europe"],
   },
 } satisfies Record<string, Referral>;
 

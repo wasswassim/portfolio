@@ -4,6 +4,8 @@ import { LANGS, type Lang } from "./config";
 export const homePath = (): string => "/";
 export const blogPath = (lang: Lang): string => `/${lang}/blog/`;
 export const articlePath = (lang: Lang, slug: string): string => `/${lang}/blog/${slug}/`;
+/** Topic page, e.g. /fr/blog/topic/crypto/ (topic ids are in src/content/articles/topics.ts) */
+export const topicPath = (lang: Lang, topicId: string): string => `/${lang}/blog/topic/${topicId}/`;
 export const aboutPath = (lang: Lang): string => `/${lang}/about/`;
 
 /** hreflang map ("en" | "fr" | "ar" | "x-default") from a per-language path builder. */

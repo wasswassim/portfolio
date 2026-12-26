@@ -1,8 +1,13 @@
 import type { Lang } from "@/lib/i18n/config";
 import type { FeeId } from "@/content/fees";
 import type { ReferralId } from "@/content/referrals";
+import type { CountryId } from "./topics";
 
-export type CategoryId = "documents" | "work" | "studies" | "language" | "daily-life" | "money";
+/** Each category belongs to one topic (topics.ts): Europe, crypto or AI app development. */
+export type CategoryId =
+  | "documents" | "work" | "studies" | "language" | "daily-life" | "money"
+  | "bitcoin" | "solana" | "crypto-basics"
+  | "ai-coding" | "architecture" | "security";
 
 /**
  * Article body as typed blocks. Text fields accept light inline markup:
@@ -116,6 +121,8 @@ export type Article = {
   /** Shared across languages; the language switcher maps through this. */
   id: string;
   category: CategoryId;
+  /** Europe topic only: the country the post is about. Omitted = Italy. */
+  country?: CountryId;
   /** ISO dates (YYYY-MM-DD). */
   publishedAt: string;
   updatedAt: string;

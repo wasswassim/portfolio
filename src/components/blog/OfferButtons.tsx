@@ -2,10 +2,12 @@ import type React from "react";
 import type { Lang } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n";
 import { REFERRALS, type Referral } from "@/content/referrals";
+import type { TopicId } from "@/content/articles/topics";
 
-/** Three round partner buttons (logo + name) between the guide card and the newsletter card. */
-export default function OfferButtons({ dict }: { lang: Lang; dict: Dictionary }) {
-  const offers = Object.values(REFERRALS) as Referral[];
+/** Round partner buttons (logo + name) for the post's topic, nothing when no partner fits it. Between the guide card and the newsletter card. */
+export default function OfferButtons({ dict, topicId }: { lang: Lang; dict: Dictionary; topicId: TopicId }) {
+  const offers = (Object.values(REFERRALS) as Referral[]).filter((r) => r.topics.includes(topicId));
+  if (offers.length === 0) return null;
   return (
     <ul className="blog-offers blog-offers-list" aria-label={dict.offers.title}>
         {offers.map((r, i) => (

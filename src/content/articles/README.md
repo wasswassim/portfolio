@@ -10,7 +10,12 @@ npm run new-article -- my-article-id work
 ```
 
 - `my-article-id`: lowercase letters, digits and hyphens. It becomes the folder name and is shared by all languages.
-- Category: `documents`, `work`, `studies`, `language` or `daily-life` (default `daily-life`).
+- Category (default `daily-life`). It sets the post's topic:
+  - Study and work in Europe: `documents`, `work`, `studies`, `language`, `daily-life`, `money`
+  - Crypto: `bitcoin`, `solana`, `crypto-basics`
+  - AI app development: `ai-coding`, `architecture`, `security`
+- Country (Europe posts only, default `italy`): `npm run new-article -- my-article-id studies france`.
+  Add a new country to `COUNTRIES` in `topics.ts` first.
 
 This copies `_template/` into `data/my-article-id/` (`article.ts`, `en.ts`, `fr.ts`, `ar.ts`) and registers it in `index.ts`.
 Replace every `TODO`. `npm run check:articles` (and every `npm run build`) fails while a `TODO` or a template rule is broken, so an unfinished post cannot be deployed.
@@ -30,6 +35,14 @@ Replace every `TODO`. `npm run check:articles` (and every `npm run build`) fails
 `guide` (the scrollable side card): a `keyFacts` block and an `ol` with "the full path in brief".
 
 Per language: `slug`, `title` (the H1), `seoTitle`, `metaDescription`, `imageAlt`, `keywords`, `summary` (answer-first, two sentences), `body`, `guide`.
+
+## Topics
+
+`topics.ts` defines the three topics, their page copy and the countries of the Europe topic. A topic page
+(`/{lang}/blog/topic/<id>/`) is built when the topic has its first post. While only one topic has posts, that
+page would repeat the blog index, so it is `noindex` and nothing links to it. The first post of a second topic
+switches on the topic cards on the blog index, the general intro there, the topic breadcrumbs and the sitemap entries.
+Post URLs never contain the topic or the country.
 
 ## Links between posts
 
