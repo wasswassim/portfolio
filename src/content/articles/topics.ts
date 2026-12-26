@@ -115,6 +115,7 @@ export type TopicId = (typeof TOPICS)[number]["id"];
  */
 export const COUNTRIES = {
   italy: { en: "Italy", fr: "Italie", ar: "إيطاليا" },
+  germany: { en: "Germany", fr: "Allemagne", ar: "ألمانيا" },
 } as const satisfies Record<string, Record<Lang, string>>;
 
 export type CountryId = keyof typeof COUNTRIES;

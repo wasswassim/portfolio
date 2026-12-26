@@ -14,7 +14,7 @@ npm run new-article -- my-article-id work
   - Study and work in Europe: `documents`, `work`, `studies`, `language`, `daily-life`, `money`
   - Crypto: `bitcoin`, `solana`, `crypto-basics`
   - AI app development: `ai-coding`, `architecture`, `security`
-- Country (Europe posts only, default `italy`): `npm run new-article -- my-article-id studies france`.
+- Country (Europe posts only, default `italy`): `npm run new-article -- my-article-id studies germany`.
   Add a new country to `COUNTRIES` in `topics.ts` first.
 
 This copies `_template/` into `data/my-article-id/` (`article.ts`, `en.ts`, `fr.ts`, `ar.ts`) and registers it in `index.ts`.
