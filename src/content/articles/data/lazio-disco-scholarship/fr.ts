@@ -210,7 +210,7 @@ export const fr: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "Pour le visa étudiant italien, une bourse DiSCo ne compte comme preuve de ressources qu'une fois attribuée : préparez donc votre [compte bloqué pour le visa étudiant](article:italy-student-visa#blocked-account) sans compter sur la bourse DiSCo.",
+      text: "Pour le visa étudiant italien, une bourse DiSCo ne compte comme preuve de ressources qu'une fois attribuée : préparez donc votre [compte bloqué pour le visa étudiant](article:italy-student-visa#blocked-account) sans compter sur la bourse DiSCo. Pour savoir ce que coûte une année, voyez [le coût des études à Rome pour un étudiant tunisien](article:first-year-budget).",
     },
 
     { type: "h2", id: "keep-the-grant", text: "8. Combien de crédits faut-il pour garder la bourse DiSCo ?" },

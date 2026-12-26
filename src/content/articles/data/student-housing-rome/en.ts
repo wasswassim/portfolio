@@ -116,7 +116,7 @@ export const en: ArticleTranslation = {
         "**Contract type:** is it a written lease, and for how long? Ask for a contract that matches your study period.",
         "**Deposit:** how much, and when exactly will it be returned?",
         "**Bills:** are electricity, gas, water, internet and building fees included, or split between flatmates?",
-        "**Registration:** who registers the lease, and when? Either party can do it, and both are liable for the tax. You need a registered lease for many procedures, such as [registering your residenza in Rome](article:residenza-rome).",
+        "**Registration:** who registers the lease, and when? Either party can do it, and both are liable for the tax. You need a registered lease for many procedures, such as [registering your residenza in Rome](article:residenza-rome). The numbers on its registration receipt go on the form: see [how to fill out the dichiarazione di residenza](article:residence-form-rome).",
       ],
     },
     {

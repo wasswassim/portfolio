@@ -211,7 +211,7 @@ export const ar: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "بالنسبة لتأشيرة الدراسة في إيطاليا، لا تُحتسب منحة DiSCo دليلًا على الموارد المالية إلا بعد إسنادها، لذا جهز [الحساب المجمد لتأشيرة الدراسة](article:italy-student-visa#blocked-account) دون الاعتماد على منحة DiSCo.",
+      text: "بالنسبة لتأشيرة الدراسة في إيطاليا، لا تُحتسب منحة DiSCo دليلًا على الموارد المالية إلا بعد إسنادها، لذا جهز [الحساب المجمد لتأشيرة الدراسة](article:italy-student-visa#blocked-account) دون الاعتماد على منحة DiSCo. ولمعرفة كلفة سنة كاملة، اطّلع على [تكاليف الدراسة في روما للطالب التونسي](article:first-year-budget).",
     },
 
     { type: "h2", id: "keep-the-grant", text: "8. كم رصيدًا تحتاج للحفاظ على منحة DiSCo؟" },

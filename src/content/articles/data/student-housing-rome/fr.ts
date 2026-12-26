@@ -116,7 +116,7 @@ export const fr: ArticleTranslation = {
         "**Type de contrat :** s'agit-il d'un bail écrit, et pour quelle durée ? Demandez un contrat adapté à votre période d'études.",
         "**Caution :** quel montant, et quand exactement sera-t-elle rendue ?",
         "**Charges :** électricité, gaz, eau, internet et charges d'immeuble sont-ils inclus, ou partagés entre colocataires ?",
-        "**Enregistrement :** qui enregistre le bail, et quand ? Chacune des deux parties peut le faire, et les deux sont responsables de la taxe. Un bail enregistré est demandé pour de nombreuses démarches, comme [l'inscription de votre residenza à Rome](article:residenza-rome).",
+        "**Enregistrement :** qui enregistre le bail, et quand ? Chacune des deux parties peut le faire, et les deux sont responsables de la taxe. Un bail enregistré est demandé pour de nombreuses démarches, comme [l'inscription de votre residenza à Rome](article:residenza-rome). Les numéros de son reçu d'enregistrement vont sur le formulaire : voyez [comment remplir la dichiarazione di residenza](article:residence-form-rome).",
       ],
     },
     {

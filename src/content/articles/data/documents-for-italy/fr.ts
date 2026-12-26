@@ -167,7 +167,7 @@ export const fr: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "La liste exacte des papiers économiques de la famille se trouve dans la [section sur les documents familiaux pour DiSCo](article:lazio-disco-scholarship#family-documents), et la liste complète pour le visa dans la [section sur les documents du visa étudiant](article:italy-student-visa#visa-documents). Lancez les papiers de famille en même temps que vos diplômes : ce sont les mêmes bureaux.",
+      text: "La liste exacte des papiers économiques de la famille se trouve dans la [section sur les documents familiaux pour DiSCo](article:lazio-disco-scholarship#family-documents), et la liste complète pour le visa dans la [section sur les documents du visa étudiant](article:italy-student-visa#visa-documents). Lancez les papiers de famille en même temps que vos diplômes : ce sont les mêmes bureaux. Pour savoir quel bureau délivre chaque papier de famille, voyez [les documents pour l'ISEE parificato](article:isee-parificato-documents).",
     },
 
     { type: "h2", id: "order-of-operations", text: "6. Dans quel ordre préparer vos documents pour l'Italie ?" },

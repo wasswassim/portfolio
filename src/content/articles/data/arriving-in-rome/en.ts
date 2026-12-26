@@ -129,7 +129,7 @@ export const en: ArticleTranslation = {
 
     {
       type: "p",
-      text: "Once you have a lease and your permit receipt, you can also register your residence at the Rome anagrafe, a separate step explained in [how to apply for residenza in Rome](article:residenza-rome).",
+      text: "Once you have a lease and your permit receipt, you can also register your residence at the Rome anagrafe, a separate step explained in [how to apply for residenza in Rome](article:residenza-rome). For the form itself, follow [the box-by-box guide to the dichiarazione di residenza](article:residence-form-rome).",
     },
 
     { type: "h2", id: "codice-fiscale", text: "3. How do you get a codice fiscale as a student in Italy?" },

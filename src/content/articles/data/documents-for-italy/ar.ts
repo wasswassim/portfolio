@@ -167,7 +167,7 @@ export const ar: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "القائمة الدقيقة للوثائق الاقتصادية للعائلة موجودة في [قسم الوثائق العائلية لمنحة DiSCo](article:lazio-disco-scholarship#family-documents)، والقائمة الكاملة للتأشيرة في [قسم وثائق تأشيرة الدراسة](article:italy-student-visa#visa-documents). ابدأ في الوثائق العائلية مع شهاداتك في نفس الوقت، فهي تمر على نفس المكاتب.",
+      text: "القائمة الدقيقة للوثائق الاقتصادية للعائلة موجودة في [قسم الوثائق العائلية لمنحة DiSCo](article:lazio-disco-scholarship#family-documents)، والقائمة الكاملة للتأشيرة في [قسم وثائق تأشيرة الدراسة](article:italy-student-visa#visa-documents). ابدأ في الوثائق العائلية مع شهاداتك في نفس الوقت، فهي تمر على نفس المكاتب. ولمعرفة المكتب الذي يسلّم كل وثيقة عائلية، اطّلع على [وثائق الـ ISEE parificato](article:isee-parificato-documents).",
     },
 
     { type: "h2", id: "order-of-operations", text: "6. بأي ترتيب تحضّر وثائقك لإيطاليا؟" },

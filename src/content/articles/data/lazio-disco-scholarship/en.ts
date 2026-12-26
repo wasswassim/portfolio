@@ -210,7 +210,7 @@ export const en: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "For the Italy student visa, a DiSCo grant counts as proof of financial means only once it is awarded, so plan your [blocked account for the student visa](article:italy-student-visa#blocked-account) without counting on the DiSCo scholarship.",
+      text: "For the Italy student visa, a DiSCo grant counts as proof of financial means only once it is awarded, so plan your [blocked account for the student visa](article:italy-student-visa#blocked-account) without counting on the DiSCo scholarship. To see what a year costs, use [the cost of studying in Rome for Tunisian students](article:first-year-budget).",
     },
 
     { type: "h2", id: "keep-the-grant", text: "8. How many credits do you need to keep the DiSCo scholarship?" },

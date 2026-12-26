@@ -127,7 +127,7 @@ export const en: ArticleTranslation = {
     },
     {
       type: "p",
-      text: "The BCT installation allowance is what most students use for their first weeks: see the [first-month budget in Rome](article:arriving-in-rome#first-month-budget).",
+      text: "The BCT installation allowance is what most students use for their first weeks: see the [first-month budget in Rome](article:arriving-in-rome#first-month-budget). For all twelve months, see [the first-year student budget in Rome](article:first-year-budget).",
     },
     {
       type: "callout",
