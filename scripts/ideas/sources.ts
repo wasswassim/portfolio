@@ -16,8 +16,8 @@ const news = (q: string, hl: string, gl: string): Feed => ({
   url: `https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:14d`)}&hl=${hl}&gl=${gl}&ceid=${gl}:${hl.split("-")[0]}`,
 });
 
-/** Countries whose autocomplete is read for the Europe topic. The live ones come first. */
-export const EUROPE_COUNTRIES = ["en italie", "en france", "en allemagne", "en espagne", "en belgique"];
+/** Countries the blog covers (owner decision 2026-12-26: Germany after Italy). Add a new one here and to the feeds below. */
+export const EUROPE_COUNTRIES = ["en italie", "en allemagne"];
 
 export const TOPIC_SOURCES: readonly TopicSources[] = [
   {
@@ -25,16 +25,18 @@ export const TOPIC_SOURCES: readonly TopicSources[] = [
     name: "Study and work in Europe",
     suggest: [
       { market: "tn:fr", seeds: EUROPE_COUNTRIES.flatMap((c) => [`étudier ${c} tunisien`, `travailler ${c} tunisien`, `contrat de travail ${c} tunisien`]) },
-      { market: "tn:ar", seeds: ["الدراسة في إيطاليا للتونسيين", "العمل في إيطاليا للتونسيين", "الدراسة في ألمانيا للتونسيين", "الدراسة في فرنسا للتونسيين"] },
+      { market: "tn:fr", seeds: ["ausbildung tunisie", "ausbildung allemagne tunisien", "visa allemagne tunisie", "goethe institut tunis", "compte bloqué allemagne", "chancenkarte tunisie"] },
+      { market: "tn:ar", seeds: ["الدراسة في إيطاليا للتونسيين", "العمل في إيطاليا للتونسيين", "الدراسة في ألمانيا للتونسيين", "العمل في ألمانيا للتونسيين"] },
     ],
     feeds: [
       news("visa étudiant tunisiens", "fr", "TN"),
-      news("Campus France Tunisie", "fr", "TN"),
-      news("tunisiens travail Allemagne visa", "fr", "TN"),
+      news("Allemagne visa tunisiens", "fr", "TN"),
+      news("Ausbildung Tunisie", "fr", "TN"),
+      news("ausländische Studierende Visum Deutschland", "de", "DE"),
       news("decreto flussi tunisini", "it", "IT"),
       news("studenti stranieri università permesso di soggiorno", "it", "IT"),
     ],
-    words: ["visa", "campus france", "universitaly", "ausbildung", "bourse", "permesso", "flussi", "schengen", "tls", "vfs", "erasmus", "تأشيرة", "منحة"],
+    words: ["visa", "universitaly", "ausbildung", "daad", "goethe", "chancenkarte", "visum", "bourse", "permesso", "flussi", "schengen", "tls", "vfs", "erasmus", "تأشيرة", "منحة"],
   },
   {
     id: "crypto",
@@ -75,4 +77,4 @@ export const TOPIC_SOURCES: readonly TopicSources[] = [
 ];
 
 /** Google's daily trending searches, for the readers' countries */
-export const TREND_GEOS = ["TN", "IT", "FR", "US"];
+export const TREND_GEOS = ["TN", "IT", "DE", "US"];

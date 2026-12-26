@@ -82,14 +82,13 @@ export async function collect(entries: IndexEntry[], today = new Date()): Promis
       });
       const feedJob = pool(topic.feeds, 4, async (feed) => {
         const page = await get(feed.url);
-        const all = page.status === 200 ? parseFeed(page.body) : [];
-        const items = recent(all, today);
+        const items = page.status === 200 ? recent(parseFeed(page.body), today) : [];
         note(feed.name, page, items.length);
-        // The feed works, it just has no news this fortnight
-        if (all.length && !items.length) Object.assign(sources[sources.length - 1], { ok: true, note: "nothing new" });
+        // A real feed without recent items works, it just has no news this fortnight
+        if (page.status === 200 && !items.length && /<(rss|feed)\b/i.test(page.body)) Object.assign(sources[sources.length - 1], { ok: true, note: "nothing new" });
         return items.map((i): Story => ({ source: feed.name, title: i.title, url: i.url, date: i.date }));
       });
-      const extraJob = topic.id === "crypto" ? coingecko(note) : topic.id === "ai-app-development" ? hackerNews(since, note) : Promise.resolve([]);
+      const extraJob = topic.id === "crypto" ? coingecko(note) : topic.id === "ai-app-development" ? hackerNews(since, note, sources) : Promise.resolve([]);
       const [suggest, feeds, extra] = await Promise.all([suggestJob, feedJob, extraJob]);
       const failed = suggest.find((s) => s.page.status !== 200);
       note(`Google autocomplete: ${topic.name}`, failed?.page ?? { status: 200 }, suggest.reduce((n, s) => n + s.list.length, 0));
@@ -121,11 +120,13 @@ async function coingecko(note: Note): Promise<Story[]> {
   return names.length ? [{ source: "CoinGecko trending", title: `Most searched coins now: ${names.join(", ")}`, url: "https://www.coingecko.com/en/highlights/trending-crypto", date: null }] : [];
 }
 
-async function hackerNews(since: number, note: Note): Promise<Story[]> {
+async function hackerNews(since: number, note: Note, sources: SourceStatus[]): Promise<Story[]> {
   const lists = await pool(["vibe coding", "coding agent", "prompt injection"], 3, async (q) => {
     const page = await get(`https://hn.algolia.com/api/v1/search?tags=story&hitsPerPage=6&numericFilters=${encodeURIComponent(`created_at_i>${since},points>20`)}&query=${encodeURIComponent(q)}`);
-    const hits = arr(rec(json(page.body)).hits).map(rec);
+    const found = rec(json(page.body)).hits;
+    const hits = arr(found).map(rec);
     note(`Hacker News: ${q}`, page, hits.length);
+    if (Array.isArray(found) && !hits.length) Object.assign(sources[sources.length - 1], { ok: true, note: "nothing new" });
     return hits.map((h): Story => ({
       source: "Hacker News",
       title: str(h.title),

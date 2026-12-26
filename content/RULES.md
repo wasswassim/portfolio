@@ -66,8 +66,9 @@ A `matchScore` under about 0.7 is a hint, not proof. Read the matched post befor
 Every topic uses the same template, the same three languages, the same FAQ and sources blocks and the
 same answer-first summary. That is what search engines and AI answers quote.
 
-**Study and work in Europe** (one country per post)
-- Facts come from the country's own sources: ministries, embassies, universities, Campus France, DAAD.
+**Study and work in Europe** (Italy and Germany, one country per post)
+- Facts come from the country's own sources: ministries, embassies, universities. For Germany: DAAD,
+  Make it in Germany, the German embassy in Tunis, the Bundesagentur für Arbeit and the Goethe-Institut.
   A rule that holds in Italy is never assumed to hold elsewhere.
 - Write for Tunisians: say which steps happen in Tunisia and what they cost in dinars.
 - Don't write from personal experience of a country the owner has not lived in.
