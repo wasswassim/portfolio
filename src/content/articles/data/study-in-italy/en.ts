@@ -195,6 +195,10 @@ export const en: ArticleTranslation = {
           a: "Yes. A Bachelor's (Laurea) in Italy needs a secondary diploma after at least 12 years of school, and the Tunisian bac meets that. You also need B2 in the language of the course, and some courses add an aptitude test, so read the call of your exact course. See [how to find a course and check its entry requirements](article:apply-university-rome#find-a-course) and [how to legalise your bac for Italy](article:documents-for-italy#legalise-documents).",
         },
         {
+          q: "Can I do a Master's in Italy with a Tunisian degree?",
+          a: "Yes. The Italian Embassy in Tunis matches the Tunisian Licence with the Italian Laurea Triennale, the three-year degree that comes before a Laurea Magistrale. The Laurea Magistrale is the two-year degree it matches with a Tunisian Master. An Italian course called \"Master\" is something else: professional training alongside the normal university path. You also need B2 in the language of the course, and each university sets its own entry requirements. See [the documents for a Master's application](article:apply-university-rome#application-file) and [how to legalise your degree for Italy](article:documents-for-italy#legalise-documents).",
+        },
+        {
           q: "Can a Tunisian student study in Italy for free?",
           a: "No, not completely. Public tuition in Rome can be low: Sapienza charges a flat EUR 300 a year for Tunisia's band, plus the EUR 140 regional tax and a EUR 16 stamp. The DiSCo Lazio scholarship can cover living costs for students who qualify, but every Tunisian student still pays application, document and visa fees and must show the blocked amount for the visa.",
         },
@@ -226,6 +230,7 @@ export const en: ArticleTranslation = {
           url: "https://universitaly-private.cineca.it/uploads/universitaly-pubblico/Circolare_2026-2027_studenti_internazionali.pdf",
         },
         { label: "Universitaly: international students", url: "https://www.universitaly.it/studenti-stranieri" },
+        { label: "Italian Embassy in Tunisia: studying in Italy, matching Italian and Tunisian degrees", url: "https://ambtunisi.esteri.it/fr/italia-e-tunisia/diplomazia-culturale/studiare-in-italia/" },
         {
           label: "Italian Embassy in Tunisia: study visa for university enrolment, 2026/27 notice",
           url: "https://ambtunisi.esteri.it/it/news/dall_ambasciata/2026/06/iscriversi-alle-universita-italiane-a-a-2026-2027-condizioni-per-la-concessione-del-visto-per-studio-immatricolazione-universitaria/",
