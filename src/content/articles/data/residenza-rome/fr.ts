@@ -33,7 +33,7 @@ export const fr: ArticleTranslation = {
     { type: "h2", id: "why-residenza", text: "1. Un étudiant a-t-il besoin de la residenza à Rome ?" },
     {
       type: "p",
-      text: "La residenza n'est pas strictement obligatoire pour un étudiant à Rome, mais elle est utile si vous restez pendant tout votre diplôme. La residenza (*iscrizione anagrafica*) signifie que la commune de Rome enregistre votre logement habituel (*dimora abituale*) à l'anagrafe. La residenza n'est pas le permesso di soggiorno, que vous demandez d'abord : voir [comment demander le permis de séjour étudiant en Italie](article:arriving-in-rome#residence-permit). L'inscription de la residenza à l'anagrafe de Rome compte pour trois raisons :",
+      text: "La residenza n'est pas strictement obligatoire pour un étudiant à Rome, mais elle est utile si vous restez pendant tout votre diplôme. La residenza (*iscrizione anagrafica*) signifie que la commune de Rome enregistre votre logement habituel (*dimora abituale*) à l'anagrafe. La residenza n'est pas le permesso di soggiorno, que vous demandez d'abord : voir [comment demander le permis de séjour étudiant en Italie](article:arriving-in-rome#residence-permit). L'inscription de la residenza à l'anagrafe de Rome compte pour quatre raisons :",
     },
     {
       type: "ul",
@@ -41,6 +41,7 @@ export const fr: ArticleTranslation = {
         "En tant que résident, vous pouvez obtenir des certificats de l'anagrafe et la carte d'identité électronique (CIE).",
         "La residenza rend votre district ASL clair pour le service national de santé.",
         "La loi demande de déclarer un déménagement dans les **20 jours** (DPR 223/1989, art. 13), et la déclaration est gratuite.",
+        "La date de la residenza lance aussi les délais pour [convertir un permis de conduire tunisien en Italie](article:convert-tunisian-driving-licence-italy).",
       ],
     },
     {
