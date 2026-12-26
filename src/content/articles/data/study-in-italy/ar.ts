@@ -196,6 +196,10 @@ export const ar: ArticleTranslation = {
           a: "نعم. الإجازة (Laurea) في إيطاليا تتطلب شهادة نهاية التعليم الثانوي بعد 12 سنة دراسة على الأقل، والباكالوريا التونسية تستوفي ذلك. وتحتاج أيضًا إلى مستوى B2 في لغة الدراسة، وبعض الاختصاصات تضيف اختبار كفاءة، لذلك اقرأ إعلان الاختصاص الذي تختاره بالضبط. اطلع على [كيف تجد اختصاصًا وتتحقق من شروط القبول](article:apply-university-rome#find-a-course) و[كيف تصادق على الباكالوريا لإيطاليا](article:documents-for-italy#legalise-documents).",
         },
         {
+          q: "هل يمكنني دراسة الماجستير في إيطاليا بشهادة تونسية؟",
+          a: "نعم. السفارة الإيطالية في تونس تعتبر الإجازة التونسية مقابلة لشهادة Laurea Triennale الإيطالية، وهي شهادة ثلاث سنوات تسبق Laurea Magistrale. أما Laurea Magistrale فهي شهادة السنتين التي تقابل الماجستير التونسي. والتكوين الإيطالي الذي يحمل اسم «Master» شيء آخر: تكوين مهني موازٍ للمسار الجامعي العادي. وتحتاج أيضًا إلى مستوى B2 في لغة الدراسة، وكل جامعة تحدد شروط القبول الخاصة بها. اطلع على [وثائق الترشح للماجستير](article:apply-university-rome#application-file) و[كيف تصادق على شهادتك لإيطاليا](article:documents-for-italy#legalise-documents).",
+        },
+        {
           q: "هل يمكن للطالب التونسي الدراسة مجانًا في إيطاليا؟",
           a: "لا، ليس بالكامل. معاليم التسجيل العمومية في روما قد تكون منخفضة: Sapienza تطلب معلومًا جزافيًا قدره 300 يورو سنويًا لفئة تونس، إضافة إلى 140 يورو ضريبة جهوية وطابع بـ 16 يورو. ومنحة DiSCo Lazio قد تغطي تكاليف العيش للطلاب المؤهلين، لكن كل طالب تونسي يدفع مع ذلك رسوم الترشح والوثائق والتأشيرة، ويجب أن يثبت المبلغ المجمّد من أجل التأشيرة.",
         },
@@ -227,6 +231,7 @@ export const ar: ArticleTranslation = {
           url: "https://universitaly-private.cineca.it/uploads/universitaly-pubblico/Circolare_2026-2027_studenti_internazionali.pdf",
         },
         { label: "Universitaly: الطلاب الدوليون", url: "https://www.universitaly.it/studenti-stranieri" },
+        { label: "السفارة الإيطالية في تونس: الدراسة في إيطاليا، تقابل الشهادات الإيطالية والتونسية", url: "https://ambtunisi.esteri.it/fr/italia-e-tunisia/diplomazia-culturale/studiare-in-italia/" },
         {
           label: "السفارة الإيطالية في تونس: تأشيرة الدراسة للتسجيل الجامعي، إعلان 2026/27",
           url: "https://ambtunisi.esteri.it/it/news/dall_ambasciata/2026/06/iscriversi-alle-universita-italiane-a-a-2026-2027-condizioni-per-la-concessione-del-visto-per-studio-immatricolazione-universitaria/",

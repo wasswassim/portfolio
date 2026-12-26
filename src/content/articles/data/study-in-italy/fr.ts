@@ -195,6 +195,10 @@ export const fr: ArticleTranslation = {
           a: "Oui. Une Licence (Laurea) en Italie demande un diplôme de fin d'études secondaires après au moins 12 ans de scolarité, ce que remplit le bac tunisien. Il faut aussi un niveau B2 dans la langue du cours, et certains cours ajoutent un test d'aptitude, alors lisez l'appel de votre cours exact. Voyez [comment trouver un cours et vérifier ses conditions d'admission](article:apply-university-rome#find-a-course) et [comment légaliser votre bac pour l'Italie](article:documents-for-italy#legalise-documents).",
         },
         {
+          q: "Peut-on faire un Master en Italie avec un diplôme tunisien ?",
+          a: "Oui. L'ambassade d'Italie à Tunis fait correspondre la Licence tunisienne à la Laurea Triennale italienne, le diplôme de trois ans qui précède la Laurea Magistrale. La Laurea Magistrale est le diplôme de deux ans qu'elle fait correspondre au Master tunisien. Une formation italienne appelée « Master » est autre chose : une formation professionnelle, en parallèle du cursus universitaire normal. Il faut aussi un niveau B2 dans la langue du cours, et chaque université fixe ses propres conditions d'admission. Voyez [les documents d'une candidature en Master](article:apply-university-rome#application-file) et [comment légaliser votre diplôme pour l'Italie](article:documents-for-italy#legalise-documents).",
+        },
+        {
           q: "Un étudiant tunisien peut-il étudier gratuitement en Italie ?",
           a: "Non, pas complètement. Les frais d'inscription publics à Rome peuvent être bas : Sapienza demande un forfait de 300 EUR par an pour la tranche de la Tunisie, plus 140 EUR de taxe régionale et un timbre de 16 EUR. La bourse DiSCo Lazio peut couvrir le coût de la vie pour les étudiants qui y ont droit, mais chaque étudiant tunisien paie quand même les frais de candidature, de documents et de visa, et doit justifier la somme bloquée pour le visa.",
         },
@@ -226,6 +230,7 @@ export const fr: ArticleTranslation = {
           url: "https://universitaly-private.cineca.it/uploads/universitaly-pubblico/Circolare_2026-2027_studenti_internazionali.pdf",
         },
         { label: "Universitaly : étudiants internationaux", url: "https://www.universitaly.it/studenti-stranieri" },
+        { label: "Ambassade d'Italie en Tunisie : étudier en Italie, correspondance des diplômes italiens et tunisiens", url: "https://ambtunisi.esteri.it/fr/italia-e-tunisia/diplomazia-culturale/studiare-in-italia/" },
         {
           label: "Ambassade d'Italie en Tunisie : visa d'études pour l'inscription universitaire, avis 2026/27",
           url: "https://ambtunisi.esteri.it/it/news/dall_ambasciata/2026/06/iscriversi-alle-universita-italiane-a-a-2026-2027-condizioni-per-la-concessione-del-visto-per-studio-immatricolazione-universitaria/",
