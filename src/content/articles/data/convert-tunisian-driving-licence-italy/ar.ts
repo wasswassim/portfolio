@@ -115,17 +115,33 @@ export const ar: ArticleTranslation = {
       type: "p",
       text: "ليس دائمًا. حسب الفصل 8 من الاتفاقية، **يمكن** للمكتب أن يطلب ترجمة رسمية، لكنه غير ملزم بذلك. وتذكر [مكاتب شمال غرب إيطاليا](https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/) أن الترجمة غير مطلوبة إلا إذا طلبها المكتب.",
     },
+    { type: "h3", id: "rome-papers", text: "ماذا يطلب مكتب الـ Motorizzazione في روما؟" },
+    {
+      type: "p",
+      text: "يطلب [مكتب روما](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) من أصحاب الرخص التونسية أمرين لا تطلبهما بعض المكاتب الأخرى: شهادة قنصلية في صحة الرخصة مؤشرًا عليها من الـ Prefettura، وصورتين. هذه قائمته المحيّنة في 29 أكتوبر 2026، إضافة إلى الوثائق المذكورة أعلاه.",
+    },
+    {
+      type: "table",
+      caption: "الوثائق الإضافية للرخصة التونسية في Motorizzazione روما (صفحة محيّنة في 29 أكتوبر 2026).",
+      head: ["الوثيقة", "كيف تحصل عليها"],
+      rows: [
+        ["شهادة قنصلية في صحة الرخصة", "من القنصلية أو السفارة التونسية في إيطاليا. إذا لم تكن بالإيطالية، فترجمها."],
+        ["تأشيرة الـ Prefettura على هذه الشهادة", "خذ الأصل الممضى وطابعًا جبائيًا بـ 16 يورو إلى [Prefettura روما](https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti)، Via Stendhal 1. الاستقبال بموعد فقط، ويُحجز على prenotazioni.utgroma.it. وهي لا تؤشر إلا على وثائق القنصليات الموجودة في مقاطعة روما."],
+        ["صورتان حديثتان", "بحجم صورة جواز السفر، بخلفية بيضاء ورأس مكشوف، وليس على ورق حراري."],
+        ["ترجمة محلّفة للرخصة", "تشترطها روما على ألبانيا والجزائر وأندورا والبرازيل وأوكرانيا. تونس ليست في هذه القائمة، لكن الصفحة تذكر أيضًا ترجمة ضمن الوثائق العامة، لذلك تأكد من ذلك في الشباك."],
+      ],
+    },
     {
       type: "callout",
-      tone: "note",
-      title: "في روما، اسأل أولًا",
-      text: "الصفحة العامة لـ [Motorizzazione روما](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) أكثر صرامة: تذكر ترجمة رسمية وصورتين، وبالنسبة لتونس شهادة قنصلية في صحة الرخصة مؤشرًا عليها من الـ Prefettura. أما منشور الوزارة فيترك للمكتب حرية طلب الترجمة والتثبت من صحة الرخصة. اسأل شباك روما عن الوثائق التي يريدها منك.",
+      tone: "tip",
+      title: "أظهر رخصتك في الشباك أولًا",
+      text: "لا تقبل روما إلا نماذج الرخص المذكورة في الاتفاقية، وتنصح بالتثبت من الأصل قبل تقديم الطلب. قم بذلك قبل أن تدفع ثمن الشهادة. يوجد المكتبان في Via Salaria 1045 (Roma Nord) وفي Via del Fosso dell'Acqua Acetosa Ostiense 9 (Roma Sud).",
     },
 
     { type: "h2", id: "cost", text: "4. كم يكلّف تحويل الرخصة؟" },
     {
       type: "p",
-      text: "المعلوم الرسمي لتحويل رخصة من خارج الاتحاد الأوروبي هو 42.20 يورو، ويُدفع عبر pagoPA. الفحص الطبي غير مشمول، وكذلك مدرسة السياقة أو الوكالة إذا استعنت بها. ولجهات Sicilia وValle d'Aosta وTrentino-Alto Adige وFriuli Venezia Giulia تعريفات خاصة بها.",
+      text: "المعلوم الرسمي لتحويل رخصة من خارج الاتحاد الأوروبي هو 42.20 يورو، ويُدفع عبر pagoPA. الفحص الطبي غير مشمول: يحدد الطبيب ثمنه، وتدفع أيضًا [16 يورو عبر pagoPA](https://motorizzazioneroma.eu/item.php?catid=2&itemid=564) (الرمز N019) مقابل الشهادة. وفي روما أضف 16 يورو لتأشيرة الـ Prefettura. وتكلفك مدرسة السياقة أو الوكالة أكثر من ذلك. ولجهات Sicilia وValle d'Aosta وTrentino-Alto Adige وFriuli Venezia Giulia تعريفات خاصة بها.",
     },
     {
       type: "fees",
@@ -140,7 +156,7 @@ export const ar: ArticleTranslation = {
       type: "steps",
       items: [
         { title: "تحقق من التاريخين", text: "قارن تاريخ الـ residenza بتاريخ إصدار الرخصة. يجب أن تكون الرخصة أقدم، وأن تكون مدة إقامتك المسجلة أقل من 6 سنوات." },
-        { title: "اطلب القائمة من مكتبك", text: "اتصل بـ Ufficio della Motorizzazione Civile (UMC) في منطقتك. اسأل عن الترجمة والصور والأصناف والموعد." },
+        { title: "اطلب القائمة من مكتبك", text: "اتصل بـ Ufficio della Motorizzazione Civile (UMC) في منطقتك. اسأل عن الترجمة والصور والأصناف والموعد. وفي روما، اطلب في هذه المرحلة الشهادة القنصلية وتأشيرة الـ Prefettura." },
         { title: "قم بالفحص الطبي", text: "احجز لدى طبيب معتمد واحتفظ بوصل الفحص. قم به قبل موعدك بوقت قصير، لأنه لا يُقبل إلا لمدة 3 أشهر." },
         { title: "ادفع واملأ استمارة TT 2112", text: "ادفع التعريفة N003 عبر pagoPA واطبع الوصل." },
         { title: "قدّم الطلب", text: "يطّلع المكتب على الرخصة الأصلية ويأخذ نسخة منها. وتحتفظ أنت بالأصل أثناء الانتظار." },
@@ -197,6 +213,8 @@ export const ar: ArticleTranslation = {
         { label: "قانون الطرقات الإيطالي، الفصل 135 (ACI)", url: "https://aci.gov.it/codice-della-strada/art-135/" },
         { label: "Motorizzazione شمال غرب إيطاليا: وثائق الرخصة التونسية", url: "https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/" },
         { label: "Motorizzazione روما: تحويل رخصة من خارج الاتحاد الأوروبي", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633" },
+        { label: "Motorizzazione روما: الشهادة الطبية للرخصة", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=564" },
+        { label: "Prefettura روما: التصديق على الوثائق القنصلية", url: "https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti" },
       ],
     },
     {

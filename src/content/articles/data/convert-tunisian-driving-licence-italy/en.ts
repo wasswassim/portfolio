@@ -114,17 +114,33 @@ export const en: ArticleTranslation = {
       type: "p",
       text: "Not always. Under article 8 of the agreement the office **can** ask for an official translation, but it does not have to. The [north-west offices](https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/) say it is not due unless they request it.",
     },
+    { type: "h3", id: "rome-papers", text: "What does the Rome Motorizzazione ask for?" },
+    {
+      type: "p",
+      text: "The [Rome office](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) asks Tunisian licence holders for two things that some other offices do not: a consular certificate that your licence is authentic, stamped by the Prefettura, and 2 photos. This is its list as updated on 29 October 2026, on top of the papers above.",
+    },
+    {
+      type: "table",
+      caption: "Extra papers for a Tunisian licence at the Motorizzazione in Rome (page updated 29 October 2026).",
+      head: ["Paper", "How to get it"],
+      rows: [
+        ["Consular certificate of authenticity", "From the Tunisian consulate or embassy in Italy. If it is not in Italian, have it translated."],
+        ["Prefettura stamp on that certificate", "Take the signed original and a EUR 16 tax stamp to the [Prefettura of Rome](https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti), Via Stendhal 1. Appointment only, booked on prenotazioni.utgroma.it. It only stamps papers from consulates in the province of Rome."],
+        ["2 recent photos", "Passport size, white background, head uncovered, not on thermal paper."],
+        ["Sworn translation of the licence", "Rome requires it for Albania, Algeria, Andorra, Brazil and Ukraine. Tunisia is not on that list, but the page also names a translation among the general papers, so confirm it at the counter."],
+      ],
+    },
     {
       type: "callout",
-      tone: "note",
-      title: "In Rome, ask first",
-      text: "The general page of the [Rome Motorizzazione](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) is stricter: it lists an official translation, 2 photos and, for Tunisia, a consular certificate of authenticity stamped by the Prefettura. The ministry circular treats the translation and the authenticity check as optional for the office. Ask the Rome counter which papers it wants from you.",
+      tone: "tip",
+      title: "Show your licence at the counter first",
+      text: "Rome accepts only the licence models named in the agreement and advises you to have the original checked before you apply. Do this before you pay for the certificate. The offices are at Via Salaria 1045 (Roma Nord) and Via del Fosso dell'Acqua Acetosa Ostiense 9 (Roma Sud).",
     },
 
     { type: "h2", id: "cost", text: "4. How much does the conversion cost?" },
     {
       type: "p",
-      text: "The official fee to convert a non-EU licence is EUR 42.20, paid through pagoPA. The medical visit is extra, and so is a driving school or agency if you use one. Sicily, Valle d'Aosta, Trentino-Alto Adige and Friuli Venezia Giulia have their own tariffs.",
+      text: "The official fee to convert a non-EU licence is EUR 42.20, paid through pagoPA. The medical visit is extra: the doctor sets the price, and you also pay [EUR 16 through pagoPA](https://motorizzazioneroma.eu/item.php?catid=2&itemid=564) (code N019) for the certificate. In Rome, add EUR 16 for the Prefettura stamp. A driving school or agency costs more. Sicily, Valle d'Aosta, Trentino-Alto Adige and Friuli Venezia Giulia have their own tariffs.",
     },
     {
       type: "fees",
@@ -139,7 +155,7 @@ export const en: ArticleTranslation = {
       type: "steps",
       items: [
         { title: "Check your two dates", text: "Compare the date you became resident with the issue date of the licence. The licence must be older, and you must be under 6 years of residence." },
-        { title: "Ask your office for its list", text: "Contact the Ufficio della Motorizzazione Civile (UMC) of your area. Ask about translation, photos, categories and appointments." },
+        { title: "Ask your office for its list", text: "Contact the Ufficio della Motorizzazione Civile (UMC) of your area. Ask about translation, photos, categories and appointments. In Rome, get the consular certificate and the Prefettura stamp at this point." },
         { title: "Do the medical visit", text: "Book an authorised doctor and keep the receipt of the visit. Do it close to your appointment, because it is only accepted for 3 months." },
         { title: "Pay and fill in form TT 2112", text: "Pay tariff N003 through pagoPA and print the receipt." },
         { title: "Hand in the request", text: "The office looks at your original licence and copies it. You keep the original while you wait." },
@@ -196,6 +212,8 @@ export const en: ArticleTranslation = {
         { label: "Road code, art. 135 (ACI)", url: "https://aci.gov.it/codice-della-strada/art-135/" },
         { label: "Motorizzazione, north-west Italy: documents for a Tunisian licence", url: "https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/" },
         { label: "Motorizzazione Roma: converting a non-EU licence", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633" },
+        { label: "Motorizzazione Roma: medical certificate for licences", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=564" },
+        { label: "Prefettura of Rome: legalisation of consular documents", url: "https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti" },
       ],
     },
     {
