@@ -16,7 +16,7 @@ type Section = { h: string; p: string[]; id?: string };
 const COPY: Record<Lang, { title: string; description: string; updated: string; sections: Section[] }> = {
   en: {
     title: "Privacy",
-    description: "How the Building a Life in Italy blog handles your data: the Brevo newsletter, reader reviews, Google AdSense ads, Ahrefs Analytics and your rights.",
+    description: "How the Wassim's Guides blog handles your data: the Brevo newsletter, reader reviews, Google AdSense ads, Ahrefs Analytics and your rights.",
     updated: "Last updated: 14 October 2026",
     sections: [
       { h: "Who is responsible", p: [`Wassim Gatri runs this blog and is responsible for the data described here. Contact: ${CONTACT}.`] },
@@ -48,7 +48,7 @@ const COPY: Record<Lang, { title: string; description: string; updated: string; 
   },
   fr: {
     title: "Confidentialité",
-    description: "Comment le blog Building a Life in Italy traite vos données : newsletter Brevo, avis des lecteurs, annonces Google AdSense, Ahrefs Analytics et vos droits.",
+    description: "Comment le blog « Les guides de Wassim » traite vos données : newsletter Brevo, avis des lecteurs, annonces Google AdSense, Ahrefs Analytics et vos droits.",
     updated: "Dernière mise à jour : 14 octobre 2026",
     sections: [
       { h: "Responsable", p: [`Wassim Gatri édite ce blog et est responsable des données décrites ici. Contact : ${CONTACT}.`] },
@@ -80,7 +80,7 @@ const COPY: Record<Lang, { title: string; description: string; updated: string; 
   },
   ar: {
     title: "الخصوصية",
-    description: "كيف تتعامل مدونة بناء حياة في إيطاليا مع بياناتك: النشرة البريدية عبر Brevo، وتقييمات القرّاء، وإعلانات Google AdSense، وAhrefs Analytics، وحقوقك.",
+    description: "كيف تتعامل مدونة «أدلة وسيم» مع بياناتك: النشرة البريدية عبر Brevo، وتقييمات القرّاء، وإعلانات Google AdSense، وAhrefs Analytics، وحقوقك.",
     updated: "آخر تحديث: 14 أكتوبر 2026",
     sections: [
       { h: "المسؤول عن البيانات", p: [`يدير وسيم القاطري هذه المدونة وهو المسؤول عن البيانات المذكورة هنا. للتواصل: ${CONTACT}.`] },

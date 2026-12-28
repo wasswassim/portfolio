@@ -24,9 +24,9 @@ export const AUTHOR_COPY: Record<
     portfolio: "My portfolio",
     title: "About the author",
     description:
-      "Wassim Gatri, a Tunisian full stack entrepreneur between Tunis and Rome, writes the Building a Life in Italy guides. Who I am, what I work on and how every guide is checked.",
+      "Wassim Gatri, a Tunisian full stack entrepreneur between Tunis and Rome, writes the blog Wassim's Guides. Who I am, what I work on and how every guide is checked.",
     intro:
-      "I'm Wassim Gatri, a Tunisian full stack entrepreneur living between Tunis and Rome. I'm currently documenting my experience and the solutions I found in this blog, Building a Life in Italy: free guides, checked against official sources, for Tunisians who study, work and settle in Italy.",
+      "I'm Wassim Gatri, a Tunisian full stack entrepreneur living between Tunis and Rome. I'm currently documenting my experience and the solutions I found in this blog, Wassim's Guides: free articles, checked against official sources, for Tunisians who study, work and settle in Italy.",
     sections: [
       {
         h: "Who I am",
@@ -75,9 +75,9 @@ export const AUTHOR_COPY: Record<
     portfolio: "Mon portfolio",
     title: "À propos de l'auteur",
     description:
-      "Wassim Gatri, entrepreneur full stack tunisien entre Tunis et Rome, écrit les guides Building a Life in Italy. Qui je suis, sur quoi je travaille et comment chaque guide est vérifié.",
+      "Wassim Gatri, entrepreneur full stack tunisien entre Tunis et Rome, écrit le blog « Les guides de Wassim ». Qui je suis, sur quoi je travaille et comment chaque guide est vérifié.",
     intro:
-      "Je suis Wassim Gatri, entrepreneur full stack tunisien, entre Tunis et Rome. Je documente en ce moment mon expérience et les solutions que j'ai trouvées dans ce blog, Building a Life in Italy : des guides gratuits, vérifiés auprès des sources officielles, pour les Tunisiens qui étudient, travaillent et s'installent en Italie.",
+      "Je suis Wassim Gatri, entrepreneur full stack tunisien, entre Tunis et Rome. Je documente en ce moment mon expérience et les solutions que j'ai trouvées dans ce blog, « Les guides de Wassim » : des articles gratuits, vérifiés auprès des sources officielles, pour les Tunisiens qui étudient, travaillent et s'installent en Italie.",
     sections: [
       {
         h: "Qui je suis",
@@ -126,9 +126,9 @@ export const AUTHOR_COPY: Record<
     portfolio: "ملفي المهني",
     title: "عن الكاتب",
     description:
-      "وسيم القاطري، رائد أعمال تونسي Full Stack بين تونس وروما، يكتب أدلة «بناء حياة في إيطاليا». من أنا، وعلى ماذا أعمل، وكيف أتحقق من كل دليل.",
+      "وسيم القاطري، رائد أعمال تونسي Full Stack بين تونس وروما، يكتب مدونة «أدلة وسيم». من أنا، وعلى ماذا أعمل، وكيف أتحقق من كل دليل.",
     intro:
-      "أنا وسيم القاطري، رائد أعمال تونسي Full Stack، أعيش بين تونس وروما. أوثّق حاليًا تجربتي والحلول التي وجدتها في هذه المدونة، «بناء حياة في إيطاليا»: أدلة مجانية، مُتحقَّق منها في المصادر الرسمية، للتونسيين الذين يدرسون ويعملون ويستقرون في إيطاليا.",
+      "أنا وسيم القاطري، رائد أعمال تونسي Full Stack، أعيش بين تونس وروما. أوثّق حاليًا تجربتي والحلول التي وجدتها في هذه المدونة، «أدلة وسيم»: مقالات مجانية، مُتحقَّق منها في المصادر الرسمية، للتونسيين الذين يدرسون ويعملون ويستقرون في إيطاليا.",
     sections: [
       {
         h: "من أنا",

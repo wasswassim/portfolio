@@ -16,7 +16,7 @@ type LinkItem = { title: string; text: string; href: string | null; external?: b
 
 const LINKS: LinkItem[] = [
   { title: "Portfolio", text: "Who I am, my projects and how we can work together", href: "/" },
-  { title: "Building a Life in Italy", text: "Free guides for Tunisians who study, work and settle in Italy", href: "/en/blog/" },
+  { title: "Wassim's Guides", text: "Free guides for Tunisians who study, work and settle in Italy", href: "/en/blog/" },
   { title: CURRENT_PROJECT.name, text: CURRENT_PROJECT.tagline, href: CURRENT_PROJECT.url, external: true, badge: CURRENT_PROJECT.url ? "New" : "Soon" },
   { title: "My stack", text: "The tools and devices I work with", href: "/stack/" },
   { title: "LinkedIn", text: "My professional profile", href: AUTHOR_LINKEDIN, external: true },
