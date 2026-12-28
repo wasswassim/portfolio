@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import { LANGS } from "@/lib/i18n/config";
-import { aboutPath, articlePath, blogPath, homePath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
-import { ARTICLES, articlesForTopic, langsWithArticles, topicIndexed } from "@/content/articles";
-import { TOPICS } from "@/content/articles/topics";
+import { aboutPath, articlePath, blogPath, countryPath, homePath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
+import { ARTICLES, articlesForCountry, articlesForTopic, langsWithArticles } from "@/content/articles";
+import { COUNTRIES, EUROPE_TOPIC, TOPICS, type CountryId } from "@/content/articles/topics";
 import { absoluteUrl } from "@/lib/seo/site";
 
 export const dynamic = "force-static";
@@ -27,14 +27,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  // Topic pages, once more than one topic has posts (until then they repeat the blog index)
+  // Topic pages with posts
   for (const topic of TOPICS) {
-    const pathFor = (l: (typeof LANGS)[number]) => (topicIndexed(l, topic.id) ? topicPath(l, topic.id) : null);
+    const pathFor = (l: (typeof LANGS)[number]) => (articlesForTopic(l, topic.id).length > 0 ? topicPath(l, topic.id) : null);
     const languages = absAll(languageAlternates(pathFor, preferredPath(pathFor, blogPath("en"))));
     for (const lang of LANGS) {
       const path = pathFor(lang);
       if (!path) continue;
       const lastModified = articlesForTopic(lang, topic.id).map(({ article }) => article.updatedAt).sort().at(-1);
+      entries.push({ url: abs(path), lastModified, alternates: { languages } });
+    }
+  }
+
+  // Country pages of the Europe topic
+  for (const country of Object.keys(COUNTRIES) as CountryId[]) {
+    const pathFor = (l: (typeof LANGS)[number]) =>
+      articlesForCountry(l, country).length > 0 ? countryPath(l, EUROPE_TOPIC, country) : null;
+    const languages = absAll(languageAlternates(pathFor, preferredPath(pathFor, blogPath("en"))));
+    for (const lang of LANGS) {
+      const path = pathFor(lang);
+      if (!path) continue;
+      const lastModified = articlesForCountry(lang, country).map(({ article }) => article.updatedAt).sort().at(-1);
       entries.push({ url: abs(path), lastModified, alternates: { languages } });
     }
   }

@@ -79,6 +79,13 @@ function BlockView({ block, lang, dict }: { block: Block; lang: Lang; dict: Dict
           </figcaption>
         </figure>
       );
+    case "code":
+      return (
+        <figure className="blog-code">
+          <figcaption>{t(block.caption)}</figcaption>
+          <pre dir="ltr" tabIndex={0} role="region" aria-label={block.caption}><code>{block.code}</code></pre>
+        </figure>
+      );
     case "table":
       // Plain table; the wrapper scrolls sideways on narrow screens instead of squeezing the columns
       return (

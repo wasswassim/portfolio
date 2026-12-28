@@ -58,6 +58,8 @@ function blockText(b: Block): string {
     case "fees":
     case "referral":
       return b.text ?? "";
+    case "code":
+      return b.caption;
     case "sources":
       return "";
   }

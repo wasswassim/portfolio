@@ -38,11 +38,20 @@ Per language: `slug`, `title` (the H1), `seoTitle`, `metaDescription`, `imageAlt
 
 ## Topics
 
-`topics.ts` defines the three topics, their page copy and the countries of the Europe topic. A topic page
-(`/{lang}/blog/topic/<id>/`) is built when the topic has its first post. While only one topic has posts, that
-page would repeat the blog index, so it is `noindex` and nothing links to it. The first post of a second topic
-switches on the topic cards on the blog index, the general intro there, the topic breadcrumbs and the sitemap entries.
+`topics.ts` defines the three topics, their page copy and the countries of the Europe topic.
+
+- `/{lang}/blog/` (the Blog button in the menu) shows one card per topic.
+- `/{lang}/blog/topic/<id>/` lists the posts of a topic. The Europe topic shows its countries instead.
+- `/{lang}/blog/topic/study-work-europe/<country>/` lists the posts about a country, with the search field.
+  Italy also has the reader profiles and the FAQ (`dict.landing`).
+
+A topic or a country without posts shows as "coming soon" and has no page. Its first post creates the page, the
+card's link, the breadcrumbs, the sitemap entry and the llms.txt section. A new country also needs a line in
+`COUNTRY_LEADS`.
 Post URLs never contain the topic or the country.
+
+Code samples use `{ type: "code", caption, code }`. Keep the code in the article's `code.ts`, shared by the three
+languages, and run it before publishing.
 
 ## Links between posts
 

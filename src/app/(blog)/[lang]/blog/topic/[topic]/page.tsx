@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LANGS, DEFAULT_LANG, LOCALE, isLang, type Lang } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
-import { articlePath, blogPath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
-import { liveTopics, seriesPosition, topicIndexed, topicSections } from "@/content/articles";
+import { articlePath, blogPath, countryPath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
+import { liveCountries, liveTopics, seriesPosition, topicSections } from "@/content/articles";
+import { COUNTRIES, EUROPE_TOPIC } from "@/content/articles/topics";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { SITE_NAME } from "@/lib/seo/site";
 import { JsonLd, personLd, breadcrumbLd, collectionPageLd } from "@/lib/seo/jsonld";
 import BlogHeader from "@/components/blog/BlogHeader";
 import BlogFooter from "@/components/blog/BlogFooter";
 import BidiText from "@/components/blog/BidiText";
+import { CountryCards } from "@/components/blog/ChoiceCards";
 
 export const dynamicParams = false;
 
@@ -19,6 +21,8 @@ export function generateStaticParams() {
 }
 
 type Props = { params: Promise<{ lang: string; topic: string }> };
+
+const isLive = (lang: Lang, topicId: string) => liveTopics(lang).some((t) => t.id === topicId);
 
 async function load({ params }: Props) {
   const { lang, topic: id } = await params;
@@ -30,16 +34,14 @@ async function load({ params }: Props) {
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
   const { lang, topic } = await load(props);
-  const pathFor = (l: Lang) => (l === lang || topicIndexed(l, topic.id) ? topicPath(l, topic.id) : null);
-  const meta = buildMetadata({
+  const pathFor = (l: Lang) => (isLive(l, topic.id) ? topicPath(l, topic.id) : null);
+  return buildMetadata({
     lang,
     path: topicPath(lang, topic.id),
     title: topic.seoTitle[lang],
     description: topic.metaDescription[lang],
     languages: languageAlternates(pathFor, preferredPath(pathFor, blogPath(DEFAULT_LANG))),
   });
-  // With a single topic this page repeats the blog index, so it stays out of search results
-  return topicIndexed(lang, topic.id) ? meta : { ...meta, robots: { index: false, follow: true } };
 }
 
 export default async function TopicPage(props: Props) {
@@ -49,7 +51,7 @@ export default async function TopicPage(props: Props) {
   const sections = topicSections(lang, topic.id);
   const posts = sections.flatMap((s) => s.groups.flatMap((g) => g.posts));
   const switcherPaths = Object.fromEntries(
-    LANGS.map((l) => [l, l === lang || topicIndexed(l, topic.id) ? topicPath(l, topic.id) : blogPath(l)]),
+    LANGS.map((l) => [l, isLive(l, topic.id) ? topicPath(l, topic.id) : blogPath(l)]),
   ) as Record<Lang, string>;
   const dateFmt = new Intl.DateTimeFormat(LOCALE[lang], { dateStyle: "long", timeZone: "UTC" });
 
@@ -60,62 +62,45 @@ export default async function TopicPage(props: Props) {
       <main id="main" className="blog-main">
         <a href={blogPath(lang)} className="blog-back">
           <span className="blog-arrow" aria-hidden="true">→</span>
-          {dict.article.back}
+          {dict.topics.all}
         </a>
         <h1 className="blog-h1 blog-topic-h1"><BidiText lang={lang}>{topic.heading[lang]}</BidiText></h1>
         <p className="blog-lead"><BidiText lang={lang}>{topic.lead[lang]}</BidiText></p>
 
-        {/* Jump links, useful once the topic covers several countries */}
-        {sections.length > 1 && (
-          <nav aria-label={topic.name[lang]} className="blog-topic-nav">
-            <ul className="blog-chips">
-              {sections.map((s) => (
-                <li key={s.country}><a className="blog-chip blog-chip-link" href={`#${s.country}`}>{s.name}</a></li>
-              ))}
-            </ul>
-          </nav>
+        {topic.id === EUROPE_TOPIC ? (
+          <CountryCards lang={lang} dict={dict} />
+        ) : (
+          <section className="blog-topic-section">
+            {sections.flatMap((s) => s.groups).map((group, _, all) => (
+              <div key={group.id}>
+                <h2 className="blog-section-title">
+                  <BidiText lang={lang}>{group.title ?? (all.length > 1 ? dict.topics.more : dict.landing.allGuides)}</BidiText>
+                </h2>
+                <ul className="blog-list blog-cards">
+                  {group.posts.map(({ article, translation }) => {
+                    const series = seriesPosition(article, lang);
+                    return (
+                      <li key={article.id} className="blog-card">
+                        <a href={articlePath(lang, translation.slug)}>
+                          <span className="blog-meta">
+                            <span className="blog-cat">{dict.categories[article.category]}</span>
+                            <time dateTime={article.publishedAt}>{dateFmt.format(new Date(article.publishedAt))}</time>
+                            {series && <span className="blog-part">{dict.series.part(series.part, series.total)}</span>}
+                          </span>
+                          <h3><BidiText lang={lang}>{translation.title}</BidiText></h3>
+                          <p><BidiText lang={lang}>{translation.metaDescription}</BidiText></p>
+                          <span className="blog-meta">
+                            {dict.landing.read} <span className="blog-arrow" aria-hidden="true">→</span>
+                          </span>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </section>
         )}
-
-        {sections.map((section) => {
-          // Country > series > post, or series > post when the topic has no countries
-          const GroupTitle = section.name ? "h3" : "h2";
-          return (
-            <section key={section.country ?? topic.id} id={section.country ?? undefined} className="blog-topic-section">
-              {section.name && <h2 className="blog-topic-country"><BidiText lang={lang}>{section.name}</BidiText></h2>}
-              {section.groups.map((group) => {
-                const CardTitle = section.name ? "h4" : "h3";
-                return (
-                  <div key={group.id}>
-                    <GroupTitle className="blog-section-title">
-                      <BidiText lang={lang}>{group.title ?? (section.groups.length > 1 ? dict.topics.more : dict.landing.allGuides)}</BidiText>
-                    </GroupTitle>
-                    <ul className="blog-list blog-cards">
-                      {group.posts.map(({ article, translation }) => {
-                        const series = seriesPosition(article, lang);
-                        return (
-                          <li key={article.id} className="blog-card">
-                            <a href={articlePath(lang, translation.slug)}>
-                              <span className="blog-meta">
-                                <span className="blog-cat">{dict.categories[article.category]}</span>
-                                <time dateTime={article.publishedAt}>{dateFmt.format(new Date(article.publishedAt))}</time>
-                                {series && <span className="blog-part">{dict.series.part(series.part, series.total)}</span>}
-                              </span>
-                              <CardTitle><BidiText lang={lang}>{translation.title}</BidiText></CardTitle>
-                              <p><BidiText lang={lang}>{translation.metaDescription}</BidiText></p>
-                              <span className="blog-meta">
-                                {dict.landing.read} <span className="blog-arrow" aria-hidden="true">→</span>
-                              </span>
-                            </a>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </div>
-                );
-              })}
-            </section>
-          );
-        })}
       </main>
       <BlogFooter lang={lang} dict={dict} />
       <JsonLd
@@ -131,7 +116,10 @@ export default async function TopicPage(props: Props) {
             path,
             name: topic.heading[lang],
             description: topic.metaDescription[lang],
-            items: posts.map(({ translation }) => ({ name: translation.title, path: articlePath(lang, translation.slug) })),
+            // The Europe page lists its countries, the others their posts
+            items: topic.id === EUROPE_TOPIC
+              ? liveCountries(lang).map((c) => ({ name: COUNTRIES[c][lang], path: countryPath(lang, topic.id, c) }))
+              : posts.map(({ translation }) => ({ name: translation.title, path: articlePath(lang, translation.slug) })),
           }),
         ]}
       />

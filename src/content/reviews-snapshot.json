@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "1692b568-5817-42a9-b238-b60f800eeca2",
+    "created_at": "2026-12-05T17:19:30.049534+00:00",
+    "author": "maram madyouni",
+    "rating": 5,
+    "body": "very helpful! thank you for making this guide",
+    "lang": "fr"
+  },
+  {
+    "id": "070234a5-d97f-4567-b0d8-292500741fe0",
+    "created_at": "2026-11-07T13:23:56.025775+00:00",
+    "author": "Doua galai",
+    "rating": 5,
+    "body": "very helpful Wassim! This guide contains the necessary details for anyone seeking guidance and help and can saves you from scams",
+    "lang": "en"
+  }
+]

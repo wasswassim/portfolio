@@ -209,6 +209,7 @@ export const ar: ArticleTranslation = {
         "**الفصل 35**: المخالفات يُعاقب عليها بالسجن من شهر إلى خمس سنوات وبخطية لا تقل عن خمسة أضعاف المبلغ المعني.",
       ],
     },
+    { type: "p", text: "ستجد الصورة الكاملة، مع العقوبات والقواعد في أوروبا، في [هل العملات الرقمية قانونية في تونس؟](article:crypto-legal-tunisia)." },
     {
       type: "figure",
       src: "/blog/central-bank-tunisia-sign.webp",

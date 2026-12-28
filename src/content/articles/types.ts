@@ -80,6 +80,8 @@ export type Block =
       /** One array per row, same length as head; cells accept inline markup */
       rows: string[][];
     }
+  /** Code sample, always shown left to right. Keep `code` in the article's code.ts, shared by the three languages. */
+  | { type: "code"; caption: string; code: string }
   | { type: "quote"; text: string; cite?: string }
   /**
    * Fee box: amounts come from src/content/fees.ts (never typed in the article). `total` adds a

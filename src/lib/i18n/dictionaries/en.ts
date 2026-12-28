@@ -12,16 +12,18 @@ export const en = {
   offers: { title: "Partner offers" },
   referral: { benefits: "What you get with this link", label: "Promo code", disclosure: "This post contains promo codes and partner links, marked as such. If you sign up through one, I may receive a reward from the provider, at no extra cost to you. This does not change the order of the options or what I say about their risks.", inline: "Partner link: I may receive a reward if you sign up through it.", generic: "A welcome reward may apply under the provider's current terms. Check them in the app before you sign up.", code: "Promo code:", newTab: "(opens in a new tab)", terms: "provider's terms" },
   guide: { collapse: "Hide the guide", expand: "Show the guide" },
-  newsletter: { title: "Subscribe to my newsletter", text: "New guides and important rule changes for Tunisians moving to Italy. No spam.", email: "Email address", consent: "I agree to receive this newsletter by email and know I can unsubscribe at any time.", privacy: "You will get a confirmation email first.", privacyLink: "Privacy", submit: "Subscribe" },
+  newsletter: { title: "Subscribe to my newsletter", text: "New guides on studying and working in Europe, crypto and AI, plus important rule changes. No spam.", email: "Email address", consent: "I agree to receive this newsletter by email and know I can unsubscribe at any time.", privacy: "You will get a confirmation email first.", privacyLink: "Privacy", submit: "Subscribe" },
   callout: { tip: "Tip", warning: "Warning", note: "Note" },
   footerNav: { label: "Site menu", home: "Home", skills: "Skills", about: "About", work: "Work", contact: "Contact", blog: "Blog", privacy: "Privacy" },
   footer: { rights: "Wassim Gatri. All rights reserved.", builtBy: "Written by Wassim Gatri" },
   notFound: { title: "Page not found", body: "This page doesn't exist or has moved.", cta: "Back to the blog" },
-  // Used once two topics have posts (multiTopic): the blog index then introduces all of them
+  // The blog index and the topic pages
   topics: {
-    title: "Browse by topic",
+    title: "Topics",
+    country: "Choose a country",
+    soon: "Coming soon",
+    all: "All topics",
     guides: (n: number) => `${n} guide${n === 1 ? "" : "s"}`,
-    searchIntro: "Type a question or a keyword below and the best guide comes up first, whichever topic it belongs to.",
     more: "More guides",
     seoTitle: "Study in Europe, Crypto and AI Guides | Wassim Gatri",
     metaDescription: "Practical guides by Wassim Gatri: studying and working in Europe for Tunisians, Bitcoin and Solana explained, and building apps with AI the right way.",

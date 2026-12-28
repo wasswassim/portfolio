@@ -12,8 +12,8 @@ export const ADSENSE_CLIENT = "ca-pub-1706908723349838";
 // 4344866190 is unused. Ads carry no "Advertisements" label (optional under AdSense policy).
 export const AD_SLOTS = { side: "5068499934", inArticle: "7794735622" };
 
-/** Posts that never show ads (owner decision 2026-10-14: crypto top-ups for residents of Tunisia). */
-const NO_ADS_ARTICLES = new Set(["redotpay-tunisia"]);
+/** Posts that never show ads (owner decision 2026-10-14: crypto top-ups for residents of Tunisia, extended to the post on the law). */
+const NO_ADS_ARTICLES = new Set(["redotpay-tunisia", "crypto-legal-tunisia"]);
 /** Sections that must not get an ad before, inside or right after them, per article id. */
 const NO_ADS_SECTIONS: Record<string, string[]> = {
   "international-card-tunisia": ["paypal-pagopa"],
