@@ -114,17 +114,33 @@ export const fr: ArticleTranslation = {
       type: "p",
       text: "Pas toujours. Selon l'article 8 de l'accord, le bureau **peut** demander une traduction officielle, mais il n'y est pas obligé. Les [bureaux du nord-ouest](https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/) indiquent qu'elle n'est pas due, sauf s'ils la demandent.",
     },
+    { type: "h3", id: "rome-papers", text: "Que demande la Motorizzazione de Rome ?" },
+    {
+      type: "p",
+      text: "Le [bureau de Rome](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) demande aux titulaires d'un permis tunisien deux choses que d'autres bureaux ne demandent pas : un certificat consulaire d'authenticité du permis, visé par la Prefettura, et 2 photos. Voici sa liste, mise à jour le 29 octobre 2026, en plus des papiers ci-dessus.",
+    },
+    {
+      type: "table",
+      caption: "Papiers supplémentaires pour un permis tunisien à la Motorizzazione de Rome (page mise à jour le 29 octobre 2026).",
+      head: ["Papier", "Comment l'obtenir"],
+      rows: [
+        ["Certificat consulaire d'authenticité", "Auprès du consulat ou de l'ambassade de Tunisie en Italie. S'il n'est pas en italien, faites-le traduire."],
+        ["Visa de la Prefettura sur ce certificat", "Apportez l'original signé et un timbre fiscal de 16 EUR à la [Prefettura de Rome](https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti), Via Stendhal 1. Uniquement sur rendez-vous, à prendre sur prenotazioni.utgroma.it. Elle ne vise que les papiers des consulats situés dans la province de Rome."],
+        ["2 photos récentes", "Format passeport, fond blanc, tête nue, pas sur papier thermique."],
+        ["Traduction assermentée du permis", "Rome l'exige pour l'Albanie, l'Algérie, Andorre, le Brésil et l'Ukraine. La Tunisie n'est pas dans cette liste, mais la page cite aussi une traduction parmi les papiers généraux : faites-le confirmer au guichet."],
+      ],
+    },
     {
       type: "callout",
-      tone: "note",
-      title: "À Rome, demandez d'abord",
-      text: "La page générale de la [Motorizzazione de Rome](https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633) est plus stricte : elle cite une traduction officielle, 2 photos et, pour la Tunisie, un certificat consulaire d'authenticité visé par la Prefettura. La circulaire du ministère laisse au bureau le choix de demander la traduction et de vérifier l'authenticité. Demandez au guichet de Rome quels papiers il attend de vous.",
+      tone: "tip",
+      title: "Montrez d'abord votre permis au guichet",
+      text: "Rome n'accepte que les modèles de permis prévus par l'accord et conseille de faire vérifier l'original avant la demande. Faites-le avant de payer le certificat. Les bureaux sont Via Salaria 1045 (Roma Nord) et Via del Fosso dell'Acqua Acetosa Ostiense 9 (Roma Sud).",
     },
 
     { type: "h2", id: "cost", text: "4. Combien coûte la conversion ?" },
     {
       type: "p",
-      text: "Le tarif officiel pour convertir un permis hors UE est de 42,20 EUR, payés par pagoPA. La visite médicale est en plus, tout comme une auto-école ou une agence si vous passez par elles. La Sicile, la Vallée d'Aoste, le Trentin-Haut-Adige et le Frioul-Vénétie Julienne ont leurs propres tarifs.",
+      text: "Le tarif officiel pour convertir un permis hors UE est de 42,20 EUR, payés par pagoPA. La visite médicale est en plus : le médecin fixe son prix, et vous payez aussi [16 EUR par pagoPA](https://motorizzazioneroma.eu/item.php?catid=2&itemid=564) (code N019) pour le certificat. À Rome, ajoutez 16 EUR pour le visa de la Prefettura. Une auto-école ou une agence coûte plus cher. La Sicile, la Vallée d'Aoste, le Trentin-Haut-Adige et le Frioul-Vénétie Julienne ont leurs propres tarifs.",
     },
     {
       type: "fees",
@@ -139,7 +155,7 @@ export const fr: ArticleTranslation = {
       type: "steps",
       items: [
         { title: "Vérifier vos deux dates", text: "Comparez la date de votre residenza et la date de délivrance du permis. Le permis doit être plus ancien, et vous devez avoir moins de 6 ans de résidence." },
-        { title: "Demander la liste à votre bureau", text: "Contactez l'Ufficio della Motorizzazione Civile (UMC) de votre zone. Posez la question de la traduction, des photos, des catégories et du rendez-vous." },
+        { title: "Demander la liste à votre bureau", text: "Contactez l'Ufficio della Motorizzazione Civile (UMC) de votre zone. Posez la question de la traduction, des photos, des catégories et du rendez-vous. À Rome, demandez à ce moment le certificat consulaire et le visa de la Prefettura." },
         { title: "Passer la visite médicale", text: "Prenez rendez-vous avec un médecin habilité et gardez le reçu de la visite. Faites-la peu avant votre rendez-vous, car elle n'est acceptée que pendant 3 mois." },
         { title: "Payer et remplir le TT 2112", text: "Payez le tarif N003 par pagoPA et imprimez le reçu." },
         { title: "Déposer la demande", text: "Le bureau regarde l'original du permis et en fait une copie. Vous gardez l'original pendant l'attente." },
@@ -196,6 +212,8 @@ export const fr: ArticleTranslation = {
         { label: "Code de la route italien, art. 135 (ACI)", url: "https://aci.gov.it/codice-della-strada/art-135/" },
         { label: "Motorizzazione du nord-ouest de l'Italie : documents pour un permis tunisien", url: "https://www.dgtno.it/tunisia-documenti-necessari-per-richiedere-la-conversione-della-patente-di-guida-estera/" },
         { label: "Motorizzazione de Rome : conversion d'un permis hors UE", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=4633" },
+        { label: "Motorizzazione de Rome : certificat médical pour le permis", url: "https://motorizzazioneroma.eu/item.php?catid=2&itemid=564" },
+        { label: "Prefettura de Rome : légalisation des documents consulaires", url: "https://prefettura.interno.gov.it/it/prefetture/roma/legalizzazione-documenti" },
       ],
     },
     {

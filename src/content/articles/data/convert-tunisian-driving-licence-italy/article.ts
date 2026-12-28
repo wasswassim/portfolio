@@ -9,7 +9,7 @@ export const convertTunisianDrivingLicenceItaly: Article = {
   id: "convert-tunisian-driving-licence-italy",
   category: "documents",
   publishedAt: "2026-12-26",
-  updatedAt: "2026-12-26",
+  updatedAt: "2026-12-28",
   lastVerified: null,
   image: { src: "/blog/og-colosseum.jpg", width: 1200, height: 630 },
   translations: { en, fr, ar },
