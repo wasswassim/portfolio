@@ -26,8 +26,8 @@ export default function AboutSection() {
           <p className="mt-6 text-lg leading-relaxed text-foreground/85 md:text-xl">
             I&apos;m Wassim Gatri, a Tunisian full stack entrepreneur living between Tunis and Rome. I&apos;m currently documenting
             my experience and the solutions I found in my blog,{" "}
-            <Link href="/en/blog/" className="pointer-events-auto font-semibold underline underline-offset-4 hover:text-foreground">Building a Life in Italy</Link>:
-            free guides, checked against official sources, for Tunisians who study, work and settle in Italy. My background is in
+            <Link href="/en/blog/" className="pointer-events-auto font-semibold underline underline-offset-4 hover:text-foreground">Wassim&apos;s Guides</Link>:
+            free articles, checked against official sources, for Tunisians who study, work and settle in Italy. My background is in
             Business Information Systems, and I&apos;m studying for a Master&apos;s in Digital Marketing at LUMSA University in
             Rome. I design and build websites and apps, plan and analyse marketing campaigns, and work with{" "}
             <mark className="rounded bg-primary px-1.5 py-0.5 font-semibold text-primary-foreground">agentic engineering</mark>{" "}
