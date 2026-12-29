@@ -1,5 +1,5 @@
 import { LANGS, type Lang } from "@/lib/i18n/config";
-import { articlePath } from "@/lib/i18n/routes";
+import { articlePath, countryPath, topicPath } from "@/lib/i18n/routes";
 import { headingIdsOf } from "./blocks";
 import { workInItalyFromTunisia } from "./data/work-in-italy-from-tunisia/article";
 import { workContractInItaly } from "./data/work-contract-in-italy/article";
@@ -22,6 +22,8 @@ import { firstYearBudget } from "./data/first-year-budget/article";
 import { residenceFormRome } from "./data/residence-form-rome/article";
 import { iseeParificatoDocuments } from "./data/isee-parificato-documents/article";
 import { convertTunisianDrivingLicenceItaly } from "./data/convert-tunisian-driving-licence-italy/article";
+import { cryptoLegalTunisia } from "./data/crypto-legal-tunisia/article";
+import { aiAppArchitecture } from "./data/ai-app-architecture/article";
 import { SERIES, type Series } from "./series";
 import { COUNTRIES, DEFAULT_COUNTRY, EUROPE_TOPIC, TOPICS, topicOfCategory, type CountryId, type Topic, type TopicId } from "./topics";
 import type { Article, ArticleTranslation } from "./types";
@@ -49,6 +51,8 @@ export const ARTICLES: readonly Article[] = [
   residenceFormRome,
   iseeParificatoDocuments,
   convertTunisianDrivingLicenceItaly,
+  cryptoLegalTunisia,
+  aiAppArchitecture,
 ];
 
 // Countries group the Europe topic only, so a country on any other post is a mistake.
@@ -224,19 +228,30 @@ export function liveTopics(lang: Lang): (Topic & { id: TopicId })[] {
   return TOPICS.filter((topic) => articlesForTopic(lang, topic.id).length > 0);
 }
 
-/** True once two topics have posts: topic pages are then linked, indexed and in the sitemap. */
-export function multiTopic(lang: Lang): boolean {
-  return liveTopics(lang).length > 1;
-}
-
-/** Whether a topic's page in this language is linked and indexed. Used by its hreflang, the switcher and the sitemap. */
-export function topicIndexed(lang: Lang, topicId: TopicId): boolean {
-  return multiTopic(lang) && articlesForTopic(lang, topicId).length > 0;
-}
-
 /** Posts of one topic, in the same order as articlesForLang. */
 export function articlesForTopic(lang: Lang, topicId: TopicId): { article: Article; translation: ArticleTranslation }[] {
   return articlesForLang(lang).filter(({ article }) => topicOfCategory(article.category).id === topicId);
+}
+
+/** Posts of the Europe topic about one country, in the same order as articlesForLang. */
+export function articlesForCountry(lang: Lang, country: CountryId): { article: Article; translation: ArticleTranslation }[] {
+  return articlesForTopic(lang, EUROPE_TOPIC).filter(({ article }) => (article.country ?? DEFAULT_COUNTRY) === country);
+}
+
+/** Countries with at least one post in this language, in display order. */
+export function liveCountries(lang: Lang): CountryId[] {
+  return (Object.keys(COUNTRIES) as CountryId[]).filter((country) => articlesForCountry(lang, country).length > 0);
+}
+
+/** The pages above a post, outermost first: its topic, then its country for the Europe topic. The last one lists the post. */
+export function parentPages(lang: Lang, article: Article): { name: string; path: string }[] {
+  const topic = topicOfCategory(article.category);
+  const pages = [{ name: topic.name[lang], path: topicPath(lang, topic.id) }];
+  if (topic.id === EUROPE_TOPIC) {
+    const country = article.country ?? DEFAULT_COUNTRY;
+    pages.push({ name: COUNTRIES[country][lang], path: countryPath(lang, topic.id, country) });
+  }
+  return pages;
 }
 
 export type TopicGroup = { id: string; title: string | null; posts: { article: Article; translation: ArticleTranslation }[] };
@@ -265,7 +280,7 @@ export function topicSections(lang: Lang, topicId: TopicId): TopicSection[] {
   };
   if (topicId !== EUROPE_TOPIC) return posts.length ? [{ country: null, name: null, groups: groupsOf(posts) }] : [];
   return (Object.keys(COUNTRIES) as CountryId[]).flatMap((country) => {
-    const list = posts.filter(({ article }) => (article.country ?? DEFAULT_COUNTRY) === country);
+    const list = articlesForCountry(lang, country);
     return list.length ? [{ country, name: COUNTRIES[country][lang], groups: groupsOf(list) }] : [];
   });
 }

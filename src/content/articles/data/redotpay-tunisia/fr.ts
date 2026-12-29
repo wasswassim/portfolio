@@ -209,6 +209,7 @@ export const fr: ArticleTranslation = {
         "**Art. 35** : les infractions sont punies d'un mois à cinq ans de prison et d'une amende d'au moins cinq fois le montant en cause.",
       ],
     },
+    { type: "p", text: "La situation complète, avec les sanctions et les règles en Europe, est dans [Crypto en Tunisie : est-ce légal ?](article:crypto-legal-tunisia)." },
     {
       type: "figure",
       src: "/blog/central-bank-tunisia-sign.webp",

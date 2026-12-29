@@ -6,8 +6,8 @@ import type { CategoryId } from "./types";
  * A post's topic comes from its category, so existing posts need no extra field and their URLs
  * never change. Country grouping applies to the Europe topic only (see COUNTRIES).
  *
- * While a single topic has posts, its page would repeat the blog index, so topic pages stay out
- * of the index, the sitemap and the site's links until a second topic goes live (multiTopic()).
+ * The blog index (/{lang}/blog/) shows one card per topic. The Europe topic opens on its countries,
+ * and each country with posts has its own page (/{lang}/blog/topic/study-work-europe/italy/).
  */
 export type Topic = {
   /** Also the URL segment, the same in every language */
@@ -119,6 +119,20 @@ export const COUNTRIES = {
 } as const satisfies Record<string, Record<Lang, string>>;
 
 export type CountryId = keyof typeof COUNTRIES;
+
+/** Text of a country's card on the Europe page. A country without posts shows as "coming soon". */
+export const COUNTRY_LEADS: Record<CountryId, Record<Lang, string>> = {
+  italy: {
+    en: "University applications, the student visa, work contracts, residenza, housing and daily life in Rome.",
+    fr: "Candidatures à l'université, visa étudiant, contrats de travail, residenza, logement et vie quotidienne à Rome.",
+    ar: "الترشح للجامعة وتأشيرة الطالب وعقود العمل والـ residenza والسكن والحياة اليومية في روما.",
+  },
+  germany: {
+    en: "Studying, vocational training and working in Germany.",
+    fr: "Études, formation professionnelle et travail en Allemagne.",
+    ar: "الدراسة والتكوين المهني والعمل في ألمانيا.",
+  },
+};
 
 /** Posts written before the Europe topic have no `country` field: they are all about Italy. */
 export const DEFAULT_COUNTRY: CountryId = "italy";

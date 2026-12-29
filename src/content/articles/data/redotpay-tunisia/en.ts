@@ -209,6 +209,7 @@ export const en: ArticleTranslation = {
         "**Art. 35**: offences are punishable by 1 month to 5 years in prison and a fine of at least five times the amount involved.",
       ],
     },
+    { type: "p", text: "The full position, with the penalties and the rules in Europe, is in [Is crypto legal in Tunisia?](article:crypto-legal-tunisia)." },
     {
       type: "figure",
       src: "/blog/central-bank-tunisia-sign.webp",

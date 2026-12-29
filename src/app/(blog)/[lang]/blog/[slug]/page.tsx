@@ -1,9 +1,10 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LANGS, DEFAULT_LANG, LOCALE, isLang, type Lang } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
-import { aboutPath, articlePath, blogPath, languageAlternates, preferredPath, topicPath } from "@/lib/i18n/routes";
-import { allArticleParams, articleBySlug, formerArticleParams, multiTopic, seriesPosition, slugForFormerSlug } from "@/content/articles";
+import { aboutPath, articlePath, blogPath, languageAlternates, preferredPath } from "@/lib/i18n/routes";
+import { allArticleParams, articleBySlug, formerArticleParams, parentPages, seriesPosition, slugForFormerSlug } from "@/content/articles";
 import { topicOfCategory } from "@/content/articles/topics";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { JsonLd, personLd, blogPostingLd, breadcrumbLd, faqLd, videoLd } from "@/lib/seo/jsonld";
@@ -107,7 +108,7 @@ export default async function ArticlePage(props: Props) {
   const faq = faqLd(faqPairsOf([...translation.body, ...guide]));
   const series = seriesPosition(article, lang);
   const topic = topicOfCategory(article.category);
-  const linkTopic = multiTopic(lang);
+  const parents = parentPages(lang, article);
   const referral = hasReferral([...translation.body, ...guide]);
   const videos = videosOf([...translation.body, ...guide])
     .map((v) => videoLd(v))
@@ -121,12 +122,12 @@ export default async function ArticlePage(props: Props) {
         <main id="main" className="blog-main blog-main--article">
           <div className="blog-article-layout">
             <article className="blog-article">
-              <a href={blogPath(lang)} className="blog-back">
+              <a href={parents.at(-1)!.path} className="blog-back">
                 <span className="blog-arrow" aria-hidden="true">→</span>
                 {dict.article.back}
               </a>
               <p className="blog-eyebrow" style={{ marginBlockStart: "1.5rem" }}>
-                {linkTopic && <><a href={topicPath(lang, topic.id)}>{topic.name[lang]}</a> <span aria-hidden="true">/</span> </>}
+                {parents.map((p) => <Fragment key={p.path}><a href={p.path}>{p.name}</a> <span aria-hidden="true">/</span> </Fragment>)}
                 {dict.categories[article.category]}
               </p>
               <h1 className="blog-h1">
@@ -195,7 +196,7 @@ export default async function ArticlePage(props: Props) {
           breadcrumbLd([
             { name: SITE_NAME, path: "/" },
             { name: dict.blogName, path: blogPath(lang) },
-            ...(linkTopic ? [{ name: topic.name[lang], path: topicPath(lang, topic.id) }] : []),
+            ...parents,
             // Parts after the first sit under their series hub
             ...(series && series.part > 1
               ? [{ name: series.hub.translation.title, path: articlePath(lang, series.hub.translation.slug) }]

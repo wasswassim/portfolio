@@ -1,6 +1,6 @@
 import { LANGS, type Lang } from "@/lib/i18n/config";
-import { articlePath, blogPath, topicPath } from "@/lib/i18n/routes";
-import { langsWithArticles, liveTopics, multiTopic, topicSections } from "@/content/articles";
+import { articlePath, blogPath, countryPath, topicPath } from "@/lib/i18n/routes";
+import { langsWithArticles, liveTopics, topicSections } from "@/content/articles";
 import { getDictionary } from "@/lib/i18n";
 import { AUTHOR, SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/seo/site";
 
@@ -12,14 +12,14 @@ const LANG_NAME: Record<Lang, string> = { en: "English", fr: "FranÃ§ais", ar: "Ø
 
 function section(lang: Lang): string {
   const lines: string[] = [`## ${LANG_NAME[lang]}: ${absoluteUrl(blogPath(lang))}`];
-  const multi = multiTopic(lang);
   for (const topic of liveTopics(lang)) {
-    if (multi) lines.push("", `### ${topic.name[lang]}: ${absoluteUrl(topicPath(lang, topic.id))}`);
+    lines.push("", `### ${topic.name[lang]}: ${absoluteUrl(topicPath(lang, topic.id))}`);
     const sections = topicSections(lang, topic.id);
-    for (const { name, groups } of sections) {
+    for (const { country, name, groups } of sections) {
+      if (country) lines.push("", `${name}: ${absoluteUrl(countryPath(lang, topic.id, country))}`);
       for (const { title, posts } of groups) {
         const label = title ?? getDictionary(lang).topics.more;
-        lines.push("", `${multi ? "####" : "###"} ${sections.length > 1 && name ? `${name}: ` : ""}${label}`, "");
+        lines.push("", `#### ${name ? `${name}: ` : ""}${label}`, "");
         for (const { translation } of posts) {
           const heading = translation.subtitle ? `${translation.title}: ${translation.subtitle}` : translation.title;
           lines.push(`- [${heading}](${absoluteUrl(articlePath(lang, translation.slug))}): ${translation.summary}`);
