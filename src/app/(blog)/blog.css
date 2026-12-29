@@ -658,6 +658,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 :lang(ar) .blog-footer-nav a { letter-spacing: 0; font-size: 0.8rem; }
 .blog-footer-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (pointer: coarse) { .blog-footer-nav a { padding-block: 0.6rem; } }
+.blog-subtitle + .blog-meta { margin-block-start: 0.9rem; }
 .blog-subtitle { margin-block: 0.6rem 0; font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.4; color: var(--muted); max-inline-size: 40rem; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -858,7 +859,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 [data-tone="4"] { --tone: #73cf11; } [data-tone="5"] { --tone: #00b67a; }
 .blog-stars svg { inline-size: 0.95rem; block-size: 0.95rem; padding: 0.12rem; border-radius: 0.15rem; }
 .blog-stars-base svg { fill: #fff; background: var(--tile-off); }
-.blog-stars-base, .blog-stars-row { display: inline-flex; gap: 0.1rem; }
+/* flex, not inline-flex: an inline box would sit on the text baseline and be cut off by .blog-stars-fill */
+.blog-stars-base, .blog-stars-row { display: flex; gap: 0.1rem; }
 .blog-stars-fill { position: absolute; inset-block: 0; inset-inline-start: 0; overflow: hidden; white-space: nowrap; }
 .blog-stars-row svg { flex: none; fill: #fff; background: var(--tone, #00b67a); }
 
@@ -883,6 +885,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .blog-reviews-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 @media (min-width: 40rem) { .blog-reviews-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .blog-reviews-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* The form is as wide as two of the three review columns */
+@media (min-width: 64rem) { .blog-rform { max-inline-size: calc((100% - 2rem) * 2 / 3 + 1rem); } }
 .blog-review { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.1rem 1.2rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); }
 .blog-review-head { display: flex; align-items: center; gap: 0.7rem; }
 .blog-review-avatar { flex: none; display: grid; place-items: center; inline-size: 2.2rem; block-size: 2.2rem; border-radius: 50%;
@@ -907,7 +911,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .blog-reviews-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 /* Review box: "rate first", square star tiles coloured by the rating (as on review sites) */
 .blog-reviews-ask { margin: 0.45rem 0 0; max-inline-size: 38rem; color: var(--muted); }
-.blog-rform { max-inline-size: 44rem; margin-block: 0.4rem 1.6rem; padding: 1.2rem 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); box-shadow: 0 1px 2px color-mix(in srgb, var(--fg) 6%, transparent); }
+.blog-rform { margin-block: 0.4rem 1.6rem; padding: 1.2rem 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); box-shadow: 0 1px 2px color-mix(in srgb, var(--fg) 6%, transparent); }
 .blog-rform-rate { margin: 0; padding: 0; border: 0; min-inline-size: 0; }
 .blog-rform-legend { padding: 0; margin-block-end: 0.6rem; font-weight: 600; }
 .blog-rform-rateline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
@@ -952,7 +956,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .blog-rcar-btn:hover { background: var(--hover); }
 .blog-rcar-btn svg { inline-size: 1rem; block-size: 1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 [dir="rtl"] .blog-rcar-btn svg { transform: scaleX(-1); }
-.blog-rcar-track { list-style: none; margin: 0; padding: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; border-radius: 0.5rem; }
+/* The gap keeps the next slide out of view when the width is not a whole number of pixels */
+.blog-rcar-track { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; border-radius: 0.5rem; }
 .blog-rcar-track::-webkit-scrollbar { display: none; }
 .blog-rcar-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .blog-rcar-slide { flex: 0 0 100%; scroll-snap-align: start; display: flex; flex-direction: column; gap: 0.35rem; padding-block: 0.2rem; }
