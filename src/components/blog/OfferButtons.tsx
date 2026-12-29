@@ -4,8 +4,12 @@ import type { Dictionary } from "@/lib/i18n";
 import { REFERRALS, type Referral } from "@/content/referrals";
 import type { TopicId } from "@/content/articles/topics";
 
+/** Posts without partner buttons (owner decision 2026-12-29: no crypto card next to the post on the law). */
+const NO_OFFERS_ARTICLES = new Set(["crypto-legal-tunisia"]);
+
 /** Round partner buttons (logo + name) for the post's topic, nothing when no partner fits it. Between the guide card and the newsletter card. */
-export default function OfferButtons({ dict, topicId }: { lang: Lang; dict: Dictionary; topicId: TopicId }) {
+export default function OfferButtons({ dict, topicId, articleId }: { lang: Lang; dict: Dictionary; topicId: TopicId; articleId: string }) {
+  if (NO_OFFERS_ARTICLES.has(articleId)) return null;
   const offers = (Object.values(REFERRALS) as Referral[]).filter((r) => r.topics.includes(topicId));
   if (offers.length === 0) return null;
   return (

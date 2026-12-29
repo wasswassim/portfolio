@@ -161,7 +161,7 @@ export default async function ArticlePage(props: Props) {
             <SideColumn>
               <RatingBadge lang={lang} />
               <GuideCard summary={translation.summary} headings={headings} guide={guide} lang={lang} dict={dict} />
-              <OfferButtons lang={lang} dict={dict} topicId={topic.id} />
+              <OfferButtons lang={lang} dict={dict} topicId={topic.id} articleId={article.id} />
               <NewsletterCard lang={lang} dict={dict} idPrefix="newsletter-side" className="blog-newsletter--side" />
               {articleHasAds(article.id) && <AdSlot kind="side" />}
             </SideColumn>
